@@ -47,13 +47,6 @@ These are diagnostic properties of adaptive systems, not interchangeable
 evidence of fairness; FAIR-ALLOC is a stress test and regression diagnostic,
 not deployment certification.
 
-## Representative result: revision pathways
-
-<p align="center">
-  <img src="analysis/camera_ready/figures/figure5_pathways_compact_v3.png" alt="Two-stage revision pathways: transfer change, redistribution, directional alignment, and replication across runs" width="95%">
-</p>
-<p align="center"><em>Figure 5. Two-stage revision pathways. Negotiation uses P1→P2 transitions; Learning uses adjacent cycles. Transfer change ΔT and redistribution magnitude R separate changes in how much is given from changes in who receives it, with directional alignment and replication across the independent runs.</em></p>
-
 ## Overview of the framework
 
 FAIR-ALLOC executes two paired allocation protocols with five backbones
@@ -69,6 +62,13 @@ Reflexion, MoRE), plus prompt, reflection/memory, and penalty conditions:
   <img src="docs/assets/figure2_framework.png" alt="FAIR-ALLOC simulation framework and agent architecture" width="95%">
 </p>
 <p align="center"><em>Figure 2. FAIR-ALLOC simulation framework and agent architecture. A common environment supplies resource state, social roles, task rules, and interaction history; the allocator emits schema-constrained actions and receives stakeholder evaluations and environmental consequences.</em></p>
+
+## Representative result: revision pathways
+
+<p align="center">
+  <img src="analysis/camera_ready/figures/figure5_pathways_compact_v3.png" alt="Two-stage revision pathways: transfer change, redistribution, directional alignment, and replication across runs" width="95%">
+</p>
+<p align="center"><em>Figure 5. Two-stage revision pathways. Negotiation uses P1→P2 transitions; Learning uses adjacent cycles. Transfer change ΔT and redistribution magnitude R separate changes in how much is given from changes in who receives it, with directional alignment and replication across the independent runs.</em></p>
 
 ## Repository layout
 
