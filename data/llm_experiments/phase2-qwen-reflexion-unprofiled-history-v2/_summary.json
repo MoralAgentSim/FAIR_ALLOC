@@ -1,0 +1,11 @@
+{
+  "experiment_id": "phase2-qwen-reflexion-unprofiled-history-v2",
+  "negotiated_rounds": 0,
+  "learning_records": 40,
+  "moral_types_negotiated": [],
+  "moral_types_learning": [
+    "reflexion_unprofiled"
+  ],
+  "prompt_variant": "true_unprofiled",
+  "chat_model": "qwen-plus"
+}

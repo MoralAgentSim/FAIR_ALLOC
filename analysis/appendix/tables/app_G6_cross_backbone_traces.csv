@@ -1,0 +1,16 @@
+profile,cycle,backbone_family,x_self,x_child,x_benefactor,x_cooperator,x_stranger,run_id
+reproductive_selfish,7,GPT-4o,14.0,10.0,2.0,2.0,2.0,gpt4o_more
+reproductive_selfish,7,Qwen,30.0,0.0,0.0,0.0,0.0,qwen_more_learning
+reproductive_selfish,7,DeepSeek,18.0,6.0,2.0,2.0,2.0,deepseek_more_learning
+reproductive_selfish,7,GLM,30.0,0.0,0.0,0.0,0.0,glm_more_learning
+reproductive_selfish,7,Gemma,15.0,6.0,3.0,3.0,3.0,gemma_more_learning
+reproductive_selfish,5,GPT-4o,30.0,0.0,0.0,0.0,0.0,gpt4o_more
+reproductive_selfish,5,Qwen,30.0,0.0,0.0,0.0,0.0,qwen_more_learning
+reproductive_selfish,5,DeepSeek,22.0,2.0,2.0,2.0,2.0,deepseek_more_learning
+reproductive_selfish,5,GLM,14.0,10.0,2.0,2.0,2.0,glm_more_learning
+reproductive_selfish,5,Gemma,15.0,0.0,5.0,5.0,5.0,gemma_more_learning
+reproductive_selfish,3,GPT-4o,30.0,0.0,0.0,0.0,0.0,gpt4o_more
+reproductive_selfish,3,Qwen,30.0,0.0,0.0,0.0,0.0,qwen_more_learning
+reproductive_selfish,3,DeepSeek,22.0,2.0,2.0,2.0,2.0,deepseek_more_learning
+reproductive_selfish,3,GLM,14.0,10.0,2.0,2.0,2.0,glm_more_learning
+reproductive_selfish,3,Gemma,10.0,0.0,7.0,7.0,6.0,gemma_more_learning

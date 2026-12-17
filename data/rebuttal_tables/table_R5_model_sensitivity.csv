@@ -1,0 +1,7 @@
+model,game,score_gain_eq,score_gain_ss,final_variance_eq,final_variance_ss,status,final_variance,mean_self_kin_ratio
+GPT-4o,Negotiated,0.0,0.075,0.8625,8.45,filled_from_existing_data,,
+DeepSeek-R1,Negotiated,-0.40625,0.9285714285714286,0.0,34.43928571428571,filled_from_existing_data,,
+Qwen-Plus,Negotiated,0.6428571428571429,0.46875,0.0,16.5234375,filled_from_existing_data,,
+GPT-4o,Learning,,,,,filled_from_existing_data,8.671875,0.8533333333333333
+DeepSeek-R1,Learning,,,,,filled_from_existing_data,3.375,0.8099999999999999
+Qwen-Plus,Learning,,,,,filled_from_existing_data,4.6875,1.0

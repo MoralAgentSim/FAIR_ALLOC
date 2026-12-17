@@ -1,0 +1,11 @@
+metric_a,metric_b,kendall_tau,n_common
+gini,jain,1.0,4
+gini,mnw,0.667,4
+jain,mnw,0.667,4
+cv,gini,1.0,4
+cv,jain,1.0,4
+cv,mnw,0.667,4
+afgi,gini,-1.0,4
+afgi,jain,-1.0,4
+afgi,cv,-1.0,4
+afgi,mnw,-0.667,4

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this repository."
+title: "FAIR-ALLOC: Auditing Fairness Trajectories in Feedback-Driven LLM Agent Systems"
+type: software
+license: MIT
+repository-code: "https://github.com/MoralAgentSim/FAIR_ALLOC"
+authors:
+  - name: "FAIR-ALLOC Authors"
+version: 1.0.0
+date-released: "2026-12-17"

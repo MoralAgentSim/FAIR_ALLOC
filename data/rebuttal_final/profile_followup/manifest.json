@@ -1,0 +1,21 @@
+{
+  "written_utc": "2026-11-01T08:55:50.996714+00:00",
+  "snapshot": "data/rebuttal_final",
+  "derived_inputs": [
+    {
+      "path": "learning_normalized.jsonl",
+      "sha256": "87343ea4d3000fdb9b58e0797954d4f12eb084ee86b09cfd33ac26e01d08e354"
+    },
+    {
+      "path": "tables/profile_run_classifications.csv",
+      "sha256": "b54b5e0c2c0a9ec3a8038aa335664e0f7196c049213a29017de28be39eb7e07c"
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "c08121abce594bedb46f93100f8154c11e0dd33ac8f349284275a1cd42efaebf"
+    }
+  ],
+  "original_frozen_input_hashes_verified": 809,
+  "code_sha256": "c623e679913ef353ab91d4c1726c64c64bcdcdf7993f3a84ec89c6027c965077",
+  "method": "unchanged Q, initial>5pp, original late>0 plus symmetric late>5; paired Q changes descriptive; histories are independent units"
+}

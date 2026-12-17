@@ -1,0 +1,3 @@
+game,task,participants,scale,labels_visible,randomized,human_baseline,main_comparison,score_columns,questionnaire_chars,protocol_chars,status
+learning,Rate and allocate,101,1-10,no_moral_type_labels_in_exported_items,documented_shuffled_sequence,preferred allocation columns in questionnaire,rating plus distance to human allocation,41,1732,697,filled_from_existing_data
+negotiated,Rate allocation stages,101,1-10,no_moral_type_labels_in_exported_items,documented_shuffled_sequence,questionnaire allocation ratings,"first, second, final allocation ratings",41,1732,697,filled_from_existing_data

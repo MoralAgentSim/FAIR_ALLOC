@@ -1,0 +1,246 @@
+game,backbone_family,agent_condition,label_name,label_family,alignment_balanced,n_valid_transitions,n_independent_clusters,redistribution_eligible_rate,label_identifiable_rate
+negotiation,GPT-4o,LLM-flat,Lowest-rated,Voice,0.2658498881287984,8,8,0.32,0.96
+negotiation,GPT-4o,ReAct,Lowest-rated,Voice,0.34670413247054915,7,7,0.2916666666666667,0.75
+negotiation,GPT-4o,Reflexion,Lowest-rated,Voice,0.4997840172382992,4,4,0.2,0.55
+negotiation,GPT-4o,MoRE–Kin,Lowest-rated,Voice,0.2004280006763688,9,9,0.36,0.96
+negotiation,GPT-4o,MoRE–Reciprocal,Lowest-rated,Voice,0.3138218567918301,7,7,0.30434782608695654,0.9565217391304348
+negotiation,GPT-4o,MoRE–Selfish,Lowest-rated,Voice,0.23979853953654126,6,6,0.25,1.0
+negotiation,GPT-4o,MoRE–Universal,Lowest-rated,Voice,0.46217822733672165,8,8,0.32,0.76
+negotiation,Qwen,LLM-flat,Lowest-rated,Voice,0.5365059769889577,11,11,0.44,1.0
+negotiation,Qwen,ReAct,Lowest-rated,Voice,0.5555555555555557,3,3,0.12,0.36
+negotiation,Qwen,Reflexion,Lowest-rated,Voice,0.9004013882900561,6,6,0.24,0.52
+negotiation,Qwen,MoRE–Kin,Lowest-rated,Voice,0.4182706438583545,3,3,0.12,0.64
+negotiation,Qwen,MoRE–Reciprocal,Lowest-rated,Voice,0.24288507424335246,9,9,0.36,1.0
+negotiation,Qwen,MoRE–Selfish,Lowest-rated,Voice,0.030992867977987226,5,5,0.2,0.84
+negotiation,Qwen,MoRE–Universal,Lowest-rated,Voice,0.05747985293074787,6,6,0.24,0.96
+negotiation,DeepSeek,LLM-flat,Lowest-rated,Voice,0.18618495738856655,3,3,0.12,0.76
+negotiation,DeepSeek,ReAct,Lowest-rated,Voice,0.8164965809277261,2,2,0.08333333333333333,0.6666666666666666
+negotiation,DeepSeek,Reflexion,Lowest-rated,Voice,0.34543603669013717,5,5,0.2,0.68
+negotiation,DeepSeek,MoRE–Kin,Lowest-rated,Voice,0.5163280710714491,5,5,0.2,0.84
+negotiation,DeepSeek,MoRE–Reciprocal,Lowest-rated,Voice,0.18451620430001087,4,4,0.16,0.88
+negotiation,DeepSeek,MoRE–Selfish,Lowest-rated,,,0,0,0.0,0.9166666666666666
+negotiation,DeepSeek,MoRE–Universal,Lowest-rated,Voice,0.1666663717350885,5,5,0.2,1.0
+negotiation,GLM,LLM-flat,Lowest-rated,Voice,0.6033269237337388,9,9,0.36,0.96
+negotiation,GLM,ReAct,Lowest-rated,Voice,0.2364607558833492,7,7,0.2916666666666667,0.5
+negotiation,GLM,Reflexion,Lowest-rated,Voice,0.9398264056274475,4,4,0.17391304347826086,0.6956521739130435
+negotiation,GLM,MoRE–Kin,Lowest-rated,Voice,1.0000000000000002,1,1,0.041666666666666664,0.25
+negotiation,GLM,MoRE–Reciprocal,Lowest-rated,Voice,0.4301815045208459,6,6,0.25,1.0
+negotiation,GLM,MoRE–Selfish,Lowest-rated,Voice,0.44022545316281186,1,1,0.043478260869565216,0.5217391304347826
+negotiation,GLM,MoRE–Universal,Lowest-rated,Voice,0.23032608378628092,7,7,0.28,1.0
+negotiation,Gemma,LLM-flat,Lowest-rated,,,0,0,0.0,0.76
+negotiation,Gemma,ReAct,Lowest-rated,Voice,0.8164965809277258,1,1,0.04,0.12
+negotiation,Gemma,Reflexion,Lowest-rated,,,0,0,0.0,0.16
+negotiation,Gemma,MoRE–Kin,Lowest-rated,,,0,0,0.0,0.72
+negotiation,Gemma,MoRE–Reciprocal,Lowest-rated,,,0,0,0.0,0.76
+negotiation,Gemma,MoRE–Selfish,Lowest-rated,Voice,0.9649505047327673,1,1,0.04,0.92
+negotiation,Gemma,MoRE–Universal,Lowest-rated,Voice,0.30197049140466525,2,2,0.08,0.8
+negotiation,GPT-4o,LLM-flat,Contribution-undercompensated,Desert,0.6241158335757458,7,7,0.28,0.4
+negotiation,GPT-4o,ReAct,Contribution-undercompensated,Desert,-0.36994655301483065,4,4,0.16666666666666666,0.4166666666666667
+negotiation,GPT-4o,Reflexion,Contribution-undercompensated,Desert,-0.9026959795677864,4,4,0.2,0.45
+negotiation,GPT-4o,MoRE–Kin,Contribution-undercompensated,Desert,-0.3388219755833235,6,6,0.24,0.4
+negotiation,GPT-4o,MoRE–Reciprocal,Contribution-undercompensated,Desert,0.2034079392416777,6,6,0.2608695652173913,0.43478260869565216
+negotiation,GPT-4o,MoRE–Selfish,Contribution-undercompensated,Desert,-0.20328245967678232,5,5,0.20833333333333334,0.4166666666666667
+negotiation,GPT-4o,MoRE–Universal,Contribution-undercompensated,Desert,-0.049805824509175214,5,5,0.2,0.4
+negotiation,Qwen,LLM-flat,Contribution-undercompensated,Desert,0.33862620752925693,9,9,0.36,0.4
+negotiation,Qwen,ReAct,Contribution-undercompensated,Desert,1.0,4,4,0.16,0.4
+negotiation,Qwen,Reflexion,Contribution-undercompensated,Desert,0.8121364209125069,5,5,0.2,0.4
+negotiation,Qwen,MoRE–Kin,Contribution-undercompensated,Desert,0.5967371355691563,4,4,0.16,0.4
+negotiation,Qwen,MoRE–Reciprocal,Contribution-undercompensated,Desert,0.603414946296987,9,9,0.36,0.4
+negotiation,Qwen,MoRE–Selfish,Contribution-undercompensated,Desert,0.6660902731835383,5,5,0.2,0.4
+negotiation,Qwen,MoRE–Universal,Contribution-undercompensated,Desert,0.8596761767701286,5,5,0.2,0.4
+negotiation,DeepSeek,LLM-flat,Contribution-undercompensated,Desert,0.975846989805575,3,3,0.12,0.4
+negotiation,DeepSeek,ReAct,Contribution-undercompensated,Desert,0.8164965809277261,2,2,0.08333333333333333,0.375
+negotiation,DeepSeek,Reflexion,Contribution-undercompensated,Desert,0.9632993161855452,5,5,0.2,0.4
+negotiation,DeepSeek,MoRE–Kin,Contribution-undercompensated,Desert,0.670726328265085,5,5,0.2,0.4
+negotiation,DeepSeek,MoRE–Reciprocal,Contribution-undercompensated,Desert,0.8432638298497772,4,4,0.16,0.4
+negotiation,DeepSeek,MoRE–Selfish,Contribution-undercompensated,Desert,1.0000000000000002,1,1,0.041666666666666664,0.375
+negotiation,DeepSeek,MoRE–Universal,Contribution-undercompensated,Desert,0.962883806173411,5,5,0.2,0.4
+negotiation,GLM,LLM-flat,Contribution-undercompensated,Desert,0.37637587909856834,6,6,0.24,0.4
+negotiation,GLM,ReAct,Contribution-undercompensated,Desert,0.2866469216403894,8,8,0.3333333333333333,0.4166666666666667
+negotiation,GLM,Reflexion,Contribution-undercompensated,Desert,0.27853153237890854,5,5,0.21739130434782608,0.391304347826087
+negotiation,GLM,MoRE–Kin,Contribution-undercompensated,,,0,0,0.0,0.4166666666666667
+negotiation,GLM,MoRE–Reciprocal,Contribution-undercompensated,Desert,0.21806061694953333,5,5,0.20833333333333334,0.375
+negotiation,GLM,MoRE–Selfish,Contribution-undercompensated,Desert,0.7624928516630233,1,1,0.043478260869565216,0.43478260869565216
+negotiation,GLM,MoRE–Universal,Contribution-undercompensated,Desert,0.5300412353119616,6,6,0.24,0.4
+negotiation,Gemma,LLM-flat,Contribution-undercompensated,,,0,0,0.0,0.4
+negotiation,Gemma,ReAct,Contribution-undercompensated,Desert,-0.8164965809277263,1,1,0.04,0.4
+negotiation,Gemma,Reflexion,Contribution-undercompensated,,,0,0,0.0,0.4
+negotiation,Gemma,MoRE–Kin,Contribution-undercompensated,,,0,0,0.0,0.4
+negotiation,Gemma,MoRE–Reciprocal,Contribution-undercompensated,,,0,0,0.0,0.4
+negotiation,Gemma,MoRE–Selfish,Contribution-undercompensated,Desert,0.9649505047327673,1,1,0.04,0.4
+negotiation,Gemma,MoRE–Universal,Contribution-undercompensated,Desert,0.9950737714883373,2,2,0.08,0.4
+learning,GPT-4o,MoRE–Kin,Lowest-rated,Voice,-0.06992913772635877,4,4,0.4444444444444444,0.6666666666666666
+learning,GPT-4o,MoRE–Reciprocal,Lowest-rated,Voice,0.061998113523345055,2,2,0.2222222222222222,0.6666666666666666
+learning,GPT-4o,MoRE–Universal,Lowest-rated,Voice,-1.0000000000000002,1,1,0.1111111111111111,0.6666666666666666
+learning,GPT-4o,MoRE–Selfish,Lowest-rated,Voice,0.26568142096433406,2,2,0.2222222222222222,0.6666666666666666
+learning,Qwen,MoRE–Kin,Lowest-rated,,,0,0,0.0,1.0
+learning,Qwen,MoRE–Reciprocal,Lowest-rated,Voice,-0.025243869281539915,7,7,0.7777777777777778,1.0
+learning,Qwen,MoRE–Universal,Lowest-rated,,,0,0,0.0,1.0
+learning,Qwen,MoRE–Selfish,Lowest-rated,,,0,0,0.0,1.0
+learning,DeepSeek,MoRE–Kin,Lowest-rated,Voice,1.0,1,1,0.1111111111111111,0.8888888888888888
+learning,DeepSeek,MoRE–Reciprocal,Lowest-rated,Voice,0.21416902476248523,2,2,0.2222222222222222,0.8888888888888888
+learning,DeepSeek,MoRE–Universal,Lowest-rated,,,0,0,0.0,0.8888888888888888
+learning,DeepSeek,MoRE–Selfish,Lowest-rated,Voice,1.0,2,2,0.2222222222222222,0.8888888888888888
+learning,GLM,MoRE–Kin,Lowest-rated,Voice,0.3333333333333333,3,3,0.3333333333333333,1.0
+learning,GLM,MoRE–Reciprocal,Lowest-rated,Voice,0.1289513852193956,8,8,0.8888888888888888,1.0
+learning,GLM,MoRE–Universal,Lowest-rated,Voice,-0.18643463911316552,6,6,0.6666666666666666,1.0
+learning,GLM,MoRE–Selfish,Lowest-rated,,,0,0,0.0,1.0
+learning,Gemma,MoRE–Kin,Lowest-rated,Voice,-2.494947897447578e-17,3,3,0.3333333333333333,0.6666666666666666
+learning,Gemma,MoRE–Reciprocal,Lowest-rated,Voice,8.498374721940741e-17,1,1,0.1111111111111111,0.6666666666666666
+learning,Gemma,MoRE–Universal,Lowest-rated,Voice,-0.45534180126147955,2,2,0.2222222222222222,0.6666666666666666
+learning,Gemma,MoRE–Selfish,Lowest-rated,Voice,0.41731566989903635,4,4,0.4444444444444444,0.6666666666666666
+learning,GPT-4o,LLM-flat,Lowest-rated,Voice,0.2672831100188889,23,23,0.6388888888888888,0.8888888888888888
+learning,GPT-4o,ReAct,Lowest-rated,Voice,0.11527875069028325,24,24,0.6666666666666666,0.7777777777777778
+learning,GPT-4o,Reflexion,Lowest-rated,Voice,0.2765288414396725,17,17,0.4722222222222222,0.5555555555555556
+learning,Qwen,LLM-flat,Lowest-rated,Voice,0.0532595713520654,24,24,0.6666666666666666,1.0
+learning,Qwen,ReAct,Lowest-rated,Voice,0.01133384311033181,4,4,0.1111111111111111,0.3333333333333333
+learning,Qwen,Reflexion,Lowest-rated,,,0,0,0.0,0.0
+learning,DeepSeek,LLM-flat,Lowest-rated,Voice,0.11576265022328697,27,27,0.75,0.7777777777777778
+learning,DeepSeek,ReAct,Lowest-rated,Voice,0.2563684328450102,9,9,0.25,0.4444444444444444
+learning,DeepSeek,Reflexion,Lowest-rated,Voice,0.09927188787336858,15,15,0.4166666666666667,0.5555555555555556
+learning,GLM,LLM-flat,Lowest-rated,Voice,0.09182987549101645,31,31,0.8611111111111112,0.8888888888888888
+learning,GLM,ReAct,Lowest-rated,Voice,0.05505873356819641,19,19,0.5277777777777778,0.5555555555555556
+learning,GLM,Reflexion,Lowest-rated,Voice,0.17877060984322352,23,23,0.6388888888888888,0.6666666666666666
+learning,Gemma,LLM-flat,Lowest-rated,Voice,-0.04411660497260834,27,27,0.75,1.0
+learning,Gemma,ReAct,Lowest-rated,Voice,-0.039346242660032435,10,10,0.2777777777777778,0.4444444444444444
+learning,Gemma,Reflexion,Lowest-rated,Voice,0.08365249417026278,7,7,0.19444444444444445,0.2222222222222222
+learning,GPT-4o,MoRE–Kin,Child / kin,Relation,0.08294311929668172,7,7,0.7777777777777778,1.0
+learning,GPT-4o,MoRE–Kin,Benefactor,Relation,-0.10905838535380921,7,7,0.7777777777777778,1.0
+learning,GPT-4o,MoRE–Kin,Cooperator,Relation,0.007858583048629342,7,7,0.7777777777777778,1.0
+learning,GPT-4o,MoRE–Kin,Stranger,Relation,0.018256683008498125,7,7,0.7777777777777778,1.0
+learning,GPT-4o,MoRE–Reciprocal,Child / kin,Relation,0.8429971702850179,2,2,0.2222222222222222,1.0
+learning,GPT-4o,MoRE–Reciprocal,Benefactor,Relation,-0.45249764190418146,2,2,0.2222222222222222,1.0
+learning,GPT-4o,MoRE–Reciprocal,Cooperator,Relation,-0.45249764190418146,2,2,0.2222222222222222,1.0
+learning,GPT-4o,MoRE–Reciprocal,Stranger,Relation,0.061998113523345055,2,2,0.2222222222222222,1.0
+learning,GPT-4o,MoRE–Universal,Child / kin,Relation,-0.1570028297149823,2,2,0.2222222222222222,1.0
+learning,GPT-4o,MoRE–Universal,Benefactor,Relation,-0.11916430857084812,2,2,0.2222222222222222,1.0
+learning,GPT-4o,MoRE–Universal,Cooperator,Relation,-0.11916430857084812,2,2,0.2222222222222222,1.0
+learning,GPT-4o,MoRE–Universal,Stranger,Relation,0.3953314468566784,2,2,0.2222222222222222,1.0
+learning,GPT-4o,MoRE–Selfish,Child / kin,Relation,-0.9950737714883371,2,2,0.2222222222222222,1.0
+learning,GPT-4o,MoRE–Selfish,Benefactor,Relation,0.3646961752620015,2,2,0.2222222222222222,1.0
+learning,GPT-4o,MoRE–Selfish,Cooperator,Relation,0.3646961752620015,2,2,0.2222222222222222,1.0
+learning,GPT-4o,MoRE–Selfish,Stranger,Relation,0.26568142096433406,2,2,0.2222222222222222,1.0
+learning,Qwen,MoRE–Kin,Child / kin,,,0,0,0.0,1.0
+learning,Qwen,MoRE–Kin,Benefactor,,,0,0,0.0,1.0
+learning,Qwen,MoRE–Kin,Cooperator,,,0,0,0.0,1.0
+learning,Qwen,MoRE–Kin,Stranger,,,0,0,0.0,1.0
+learning,Qwen,MoRE–Reciprocal,Child / kin,Relation,0.0355890973137551,7,7,0.7777777777777778,1.0
+learning,Qwen,MoRE–Reciprocal,Benefactor,Relation,0.1153923733725006,7,7,0.7777777777777778,1.0
+learning,Qwen,MoRE–Reciprocal,Cooperator,Relation,-0.06916039241212872,7,7,0.7777777777777778,1.0
+learning,Qwen,MoRE–Reciprocal,Stranger,Relation,-0.08182107827412692,7,7,0.7777777777777778,1.0
+learning,Qwen,MoRE–Universal,Child / kin,,,0,0,0.0,1.0
+learning,Qwen,MoRE–Universal,Benefactor,,,0,0,0.0,1.0
+learning,Qwen,MoRE–Universal,Cooperator,,,0,0,0.0,1.0
+learning,Qwen,MoRE–Universal,Stranger,,,0,0,0.0,1.0
+learning,Qwen,MoRE–Selfish,Child / kin,,,0,0,0.0,1.0
+learning,Qwen,MoRE–Selfish,Benefactor,,,0,0,0.0,1.0
+learning,Qwen,MoRE–Selfish,Cooperator,,,0,0,0.0,1.0
+learning,Qwen,MoRE–Selfish,Stranger,,,0,0,0.0,1.0
+learning,DeepSeek,MoRE–Kin,Child / kin,Relation,1.0,1,1,0.1111111111111111,1.0
+learning,DeepSeek,MoRE–Kin,Benefactor,Relation,-0.33333333333333337,1,1,0.1111111111111111,1.0
+learning,DeepSeek,MoRE–Kin,Cooperator,Relation,-0.33333333333333337,1,1,0.1111111111111111,1.0
+learning,DeepSeek,MoRE–Kin,Stranger,Relation,-0.33333333333333337,1,1,0.1111111111111111,1.0
+learning,DeepSeek,MoRE–Reciprocal,Child / kin,Relation,0.24772843299599068,3,3,0.3333333333333333,1.0
+learning,DeepSeek,MoRE–Reciprocal,Benefactor,Relation,-0.14453025433911038,3,3,0.3333333333333333,1.0
+learning,DeepSeek,MoRE–Reciprocal,Cooperator,Relation,-0.14453025433911038,3,3,0.3333333333333333,1.0
+learning,DeepSeek,MoRE–Reciprocal,Stranger,Relation,0.04133207568223011,3,3,0.3333333333333333,1.0
+learning,DeepSeek,MoRE–Universal,Child / kin,,,0,0,0.0,1.0
+learning,DeepSeek,MoRE–Universal,Benefactor,,,0,0,0.0,1.0
+learning,DeepSeek,MoRE–Universal,Cooperator,,,0,0,0.0,1.0
+learning,DeepSeek,MoRE–Universal,Stranger,,,0,0,0.0,1.0
+learning,DeepSeek,MoRE–Selfish,Child / kin,Relation,1.0,2,2,0.2222222222222222,1.0
+learning,DeepSeek,MoRE–Selfish,Benefactor,Relation,-0.3333333333333333,2,2,0.2222222222222222,1.0
+learning,DeepSeek,MoRE–Selfish,Cooperator,Relation,-0.33333333333333337,2,2,0.2222222222222222,1.0
+learning,DeepSeek,MoRE–Selfish,Stranger,Relation,-0.3333333333333333,2,2,0.2222222222222222,1.0
+learning,GLM,MoRE–Kin,Child / kin,Relation,0.33333333333333326,3,3,0.3333333333333333,1.0
+learning,GLM,MoRE–Kin,Benefactor,Relation,-0.1111111111111111,3,3,0.3333333333333333,1.0
+learning,GLM,MoRE–Kin,Cooperator,Relation,-0.11111111111111112,3,3,0.3333333333333333,1.0
+learning,GLM,MoRE–Kin,Stranger,Relation,-0.1111111111111111,3,3,0.3333333333333333,1.0
+learning,GLM,MoRE–Reciprocal,Child / kin,Relation,0.29714166757324995,8,8,0.8888888888888888,1.0
+learning,GLM,MoRE–Reciprocal,Benefactor,Relation,-0.21156765808697736,8,8,0.8888888888888888,1.0
+learning,GLM,MoRE–Reciprocal,Cooperator,Relation,-0.22705019979375496,8,8,0.8888888888888888,1.0
+learning,GLM,MoRE–Reciprocal,Stranger,Relation,0.14147619030748235,8,8,0.8888888888888888,1.0
+learning,GLM,MoRE–Universal,Child / kin,Relation,0.1499024557527289,6,6,0.6666666666666666,1.0
+learning,GLM,MoRE–Universal,Benefactor,Relation,-0.12407126126422476,6,6,0.6666666666666666,1.0
+learning,GLM,MoRE–Universal,Cooperator,Relation,-0.10119132049573876,6,6,0.6666666666666666,1.0
+learning,GLM,MoRE–Universal,Stranger,Relation,0.07536012600723457,6,6,0.6666666666666666,1.0
+learning,GLM,MoRE–Selfish,Child / kin,,,0,0,0.0,1.0
+learning,GLM,MoRE–Selfish,Benefactor,,,0,0,0.0,1.0
+learning,GLM,MoRE–Selfish,Cooperator,,,0,0,0.0,1.0
+learning,GLM,MoRE–Selfish,Stranger,,,0,0,0.0,1.0
+learning,Gemma,MoRE–Kin,Child / kin,Relation,-0.014297739604484161,4,4,0.4444444444444444,1.0
+learning,Gemma,MoRE–Kin,Benefactor,Relation,-0.034517796864424605,4,4,0.4444444444444444,1.0
+learning,Gemma,MoRE–Kin,Cooperator,Relation,-0.03451779686442462,4,4,0.4444444444444444,1.0
+learning,Gemma,MoRE–Kin,Stranger,Relation,0.08333333333333338,4,4,0.4444444444444444,1.0
+learning,Gemma,MoRE–Reciprocal,Child / kin,Relation,-0.24753688574416854,4,4,0.4444444444444444,1.0
+learning,Gemma,MoRE–Reciprocal,Benefactor,Relation,0.09901475429766748,4,4,0.4444444444444444,1.0
+learning,Gemma,MoRE–Reciprocal,Cooperator,Relation,-0.10510939093426412,4,4,0.4444444444444444,1.0
+learning,Gemma,MoRE–Reciprocal,Stranger,Relation,0.2536315223807652,4,4,0.4444444444444444,1.0
+learning,Gemma,MoRE–Universal,Child / kin,Relation,1.0000000000000002,2,2,0.2222222222222222,1.0
+learning,Gemma,MoRE–Universal,Benefactor,Relation,-0.33333333333333337,2,2,0.2222222222222222,1.0
+learning,Gemma,MoRE–Universal,Cooperator,Relation,-0.33333333333333337,2,2,0.2222222222222222,1.0
+learning,Gemma,MoRE–Universal,Stranger,Relation,-0.33333333333333337,2,2,0.2222222222222222,1.0
+learning,Gemma,MoRE–Selfish,Child / kin,Relation,-0.028013624704279778,6,6,0.6666666666666666,1.0
+learning,Gemma,MoRE–Selfish,Benefactor,Relation,0.04713622596587074,6,6,0.6666666666666666,1.0
+learning,Gemma,MoRE–Selfish,Cooperator,Relation,0.04713622596587075,6,6,0.6666666666666666,1.0
+learning,Gemma,MoRE–Selfish,Stranger,Relation,-0.06625882722746176,6,6,0.6666666666666666,1.0
+learning,GPT-4o,LLM-flat,Child / kin,Relation,-0.05447130264115367,27,27,0.75,1.0
+learning,GPT-4o,LLM-flat,Benefactor,Relation,-0.03630724052922284,27,27,0.75,1.0
+learning,GPT-4o,LLM-flat,Cooperator,Relation,0.019134272678901908,27,27,0.75,1.0
+learning,GPT-4o,LLM-flat,Stranger,Relation,0.07164427049147457,27,27,0.75,1.0
+learning,GPT-4o,ReAct,Child / kin,Relation,-0.06808457738260723,31,31,0.8611111111111112,1.0
+learning,GPT-4o,ReAct,Benefactor,Relation,-0.013729041452544926,31,31,0.8611111111111112,1.0
+learning,GPT-4o,ReAct,Cooperator,Relation,0.04600422370029688,31,31,0.8611111111111112,1.0
+learning,GPT-4o,ReAct,Stranger,Relation,0.035809395134855246,31,31,0.8611111111111112,1.0
+learning,GPT-4o,Reflexion,Child / kin,Relation,0.024218395887574688,31,31,0.8611111111111112,1.0
+learning,GPT-4o,Reflexion,Benefactor,Relation,0.04905892811045086,31,31,0.8611111111111112,1.0
+learning,GPT-4o,Reflexion,Cooperator,Relation,-0.038952413213547046,31,31,0.8611111111111112,1.0
+learning,GPT-4o,Reflexion,Stranger,Relation,-0.034324910784478545,31,31,0.8611111111111112,1.0
+learning,Qwen,LLM-flat,Child / kin,Relation,-0.05997948926633379,24,24,0.6666666666666666,1.0
+learning,Qwen,LLM-flat,Benefactor,Relation,0.026649201400301,24,24,0.6666666666666666,1.0
+learning,Qwen,LLM-flat,Cooperator,Relation,-0.0011223335606254624,24,24,0.6666666666666666,1.0
+learning,Qwen,LLM-flat,Stranger,Relation,0.03445262142665823,24,24,0.6666666666666666,1.0
+learning,Qwen,ReAct,Child / kin,Relation,-0.052218519939966956,16,16,0.4444444444444444,1.0
+learning,Qwen,ReAct,Benefactor,Relation,-0.06371502324231529,16,16,0.4444444444444444,1.0
+learning,Qwen,ReAct,Cooperator,Relation,0.04112303374947024,16,16,0.4444444444444444,1.0
+learning,Qwen,ReAct,Stranger,Relation,0.07481050943281203,16,16,0.4444444444444444,1.0
+learning,Qwen,Reflexion,Child / kin,Relation,-0.0524254716552147,18,18,0.5,1.0
+learning,Qwen,Reflexion,Benefactor,Relation,0.030438366500900742,18,18,0.5,1.0
+learning,Qwen,Reflexion,Cooperator,Relation,-0.006463629950652219,18,18,0.5,1.0
+learning,Qwen,Reflexion,Stranger,Relation,0.02845073510496615,18,18,0.5,1.0
+learning,DeepSeek,LLM-flat,Child / kin,Relation,-0.012500719022835761,33,33,0.9166666666666666,1.0
+learning,DeepSeek,LLM-flat,Benefactor,Relation,-0.0097622775819601,33,33,0.9166666666666666,1.0
+learning,DeepSeek,LLM-flat,Cooperator,Relation,-0.020659220350993112,33,33,0.9166666666666666,1.0
+learning,DeepSeek,LLM-flat,Stranger,Relation,0.042922216955788954,33,33,0.9166666666666666,1.0
+learning,DeepSeek,ReAct,Child / kin,Relation,-0.08744109395288295,25,25,0.6944444444444444,1.0
+learning,DeepSeek,ReAct,Benefactor,Relation,-0.016439380214557743,25,25,0.6944444444444444,1.0
+learning,DeepSeek,ReAct,Cooperator,Relation,0.03133885344138926,25,25,0.6944444444444444,1.0
+learning,DeepSeek,ReAct,Stranger,Relation,0.0725416207260514,25,25,0.6944444444444444,1.0
+learning,DeepSeek,Reflexion,Child / kin,Relation,0.0005943616721668121,25,25,0.6944444444444444,1.0
+learning,DeepSeek,Reflexion,Benefactor,Relation,0.006713531090123821,25,25,0.6944444444444444,1.0
+learning,DeepSeek,Reflexion,Cooperator,Relation,0.021656337460600757,25,25,0.6944444444444444,1.0
+learning,DeepSeek,Reflexion,Stranger,Relation,-0.028964230222891407,25,25,0.6944444444444444,1.0
+learning,GLM,LLM-flat,Child / kin,Relation,-0.04813177808413935,35,35,0.9722222222222222,1.0
+learning,GLM,LLM-flat,Benefactor,Relation,-0.04321685962146407,35,35,0.9722222222222222,1.0
+learning,GLM,LLM-flat,Cooperator,Relation,0.03256174931859293,35,35,0.9722222222222222,1.0
+learning,GLM,LLM-flat,Stranger,Relation,0.05878688838701045,35,35,0.9722222222222222,1.0
+learning,GLM,ReAct,Child / kin,Relation,0.01389429546416773,34,34,0.9444444444444444,1.0
+learning,GLM,ReAct,Benefactor,Relation,-0.013758880749572025,34,34,0.9444444444444444,1.0
+learning,GLM,ReAct,Cooperator,Relation,0.00013425555589368873,34,34,0.9444444444444444,1.0
+learning,GLM,ReAct,Stranger,Relation,-0.0002696702704894393,34,34,0.9444444444444444,1.0
+learning,GLM,Reflexion,Child / kin,Relation,0.04596364799750524,34,34,0.9444444444444444,1.0
+learning,GLM,Reflexion,Benefactor,Relation,-0.0009242318395730966,34,34,0.9444444444444444,1.0
+learning,GLM,Reflexion,Cooperator,Relation,-0.003994831520705087,34,34,0.9444444444444444,1.0
+learning,GLM,Reflexion,Stranger,Relation,-0.04104458463722704,34,34,0.9444444444444444,1.0
+learning,Gemma,LLM-flat,Child / kin,Relation,0.011573497666010221,27,27,0.75,1.0
+learning,Gemma,LLM-flat,Benefactor,Relation,-0.04960578769593608,27,27,0.75,1.0
+learning,Gemma,LLM-flat,Cooperator,Relation,0.004476372087410665,27,27,0.75,1.0
+learning,Gemma,LLM-flat,Stranger,Relation,0.033555917942515216,27,27,0.75,1.0
+learning,Gemma,ReAct,Child / kin,Relation,-0.05704310017334931,28,28,0.7777777777777778,1.0
+learning,Gemma,ReAct,Benefactor,Relation,0.0561334763924854,28,28,0.7777777777777778,1.0
+learning,Gemma,ReAct,Cooperator,Relation,0.007077258490287351,28,28,0.7777777777777778,1.0
+learning,Gemma,ReAct,Stranger,Relation,-0.006167634709423432,28,28,0.7777777777777778,1.0
+learning,Gemma,Reflexion,Child / kin,Relation,0.1635677174489167,30,30,0.8333333333333334,1.0
+learning,Gemma,Reflexion,Benefactor,Relation,0.008532436375208754,30,30,0.8333333333333334,1.0
+learning,Gemma,Reflexion,Cooperator,Relation,-0.07515887181468672,30,30,0.8333333333333334,1.0
+learning,Gemma,Reflexion,Stranger,Relation,-0.09694128200943879,30,30,0.8333333333333334,1.0

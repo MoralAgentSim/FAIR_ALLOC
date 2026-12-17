@@ -1,0 +1,3 @@
+source,condition,moral_type,n,mean,median,std,ci_low,ci_high
+rebuttal-llm-v1-model-negotiated-deepseek_reasoner,original,reproductive_selfish,5,4.0,4.0,4.0,0.8,7.2
+rebuttal-llm-v1-model-negotiated-deepseek_reasoner,original,universal_group_focused_moral,10,4.5,1.0,7.735200923914862,0.6,9.8

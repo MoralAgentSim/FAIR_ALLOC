@@ -1,0 +1,30 @@
+{
+  "size_mm": [
+    183,
+    60
+  ],
+  "previous_size_mm": [
+    183,
+    76
+  ],
+  "height_reduction_pct": 21.052631578947366,
+  "heatmap_cell_width_mm": 7,
+  "previous_heatmap_cell_width_mm": 6.38,
+  "inset_legends_cover_no_data_markers": true,
+  "horizontal_backbone_labels_do_not_overlap": true,
+  "fresh_run_points": 72,
+  "transfer_scale_pp": 15.0,
+  "redistribution_scale_pp": 16.0,
+  "frozen_data_verification": {
+    "derived_input_hashes_verified": 2,
+    "full_frozen_snapshot_present": false,
+    "frozen_input_hashes_verified": 0,
+    "all_72_run_points_recomputed": true,
+    "all_72_profile_checks_recomputed": true,
+    "hidden_threshold_unit": "HP",
+    "same_slot_transitions": true
+  },
+  "previous_files_unchanged": 0,
+  "generator_sha256": "567daa5e0561b1d5cb2945830998ec0bbafb5f6ccab2147059c3884d94f09ce9",
+  "dependency_sha256": "108421cbf69416134f65e75e76959a4d7e7fdb134f1d647ca655f2b30a236d29"
+}

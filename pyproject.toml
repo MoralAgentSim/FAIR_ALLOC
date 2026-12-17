@@ -1,0 +1,39 @@
+[project]
+name = "fair-alloc"
+version = "1.0.0"
+description = "FAIR-ALLOC: trajectory-level fairness audit of feedback-driven LLM multi-agent allocation systems"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "scikit-learn>=1.4",
+    "openpyxl>=3.1",
+    "pydantic>=2.7",
+    "python-dotenv>=1.0",
+    "openai>=1.40",
+    "colorlog>=6.9",
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E9", "F401", "F841", "F821", "F811"]
+ignore = []
+
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["fair_alloc"]

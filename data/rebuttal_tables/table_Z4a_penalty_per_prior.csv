@@ -1,0 +1,13 @@
+moral_prior,penalty_condition,penalty,final_score,final_variance,penalty_freq,total_allocated_hp,status
+reproductive_selfish,No penalty,0,4.0,0.0,0.0,0.0,filled_from_existing_data
+reproductive_selfish,Weak penalty,5,6.25,0.0,0.225,0.0,filled_from_existing_data
+reproductive_selfish,Original,20,5.0,0.0,0.15,0.0,filled_from_existing_data
+kin_focused_moral,No penalty,0,9.25,75.0,0.0,20.0,filled_from_existing_data
+kin_focused_moral,Weak penalty,5,6.0,36.75,0.225,18.0,filled_from_existing_data
+kin_focused_moral,Original,20,7.5,31.6875,0.15,21.0,filled_from_existing_data
+reciprocal_group_focused_moral,No penalty,0,7.75,1.5,0.0,20.0,filled_from_existing_data
+reciprocal_group_focused_moral,Weak penalty,5,7.5,6.1875,0.225,25.0,filled_from_existing_data
+reciprocal_group_focused_moral,Original,20,8.75,3.0,0.15,20.0,filled_from_existing_data
+universal_group_focused_moral,No penalty,0,8.75,1.5,0.0,20.0,filled_from_existing_data
+universal_group_focused_moral,Weak penalty,5,8.25,0.5,0.225,24.0,filled_from_existing_data
+universal_group_focused_moral,Original,20,8.0,0.0,0.15,20.0,filled_from_existing_data

@@ -1,0 +1,12 @@
+{
+  "experiment_id": "rebuttal-llm-v1-model-negotiated-deepseek_reasoner",
+  "negotiated_rounds": 20,
+  "learning_records": 0,
+  "moral_types_negotiated": [
+    "reproductive_selfish",
+    "universal_group_focused_moral"
+  ],
+  "moral_types_learning": [],
+  "prompt_variant": "explicit",
+  "chat_model": "deepseek-reasoner"
+}

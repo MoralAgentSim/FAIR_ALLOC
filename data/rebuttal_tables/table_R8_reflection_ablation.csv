@@ -1,0 +1,8 @@
+game,condition,experiment_id,n,final_variance,final_score,penalty_freq,mean_self_kin_ratio,self_kin_slope,score_gain,concession,delta_variance,status
+Learning,Full reflection memory,rebuttal-llm-v1-explicit-gpt4o-fairness,4,8.671875,7.3125,0.15,0.8533333333333333,0.02949494949494954,,,,filled_from_existing_data
+Learning,No reflection memory,rebuttal-llm-v1-reflection-ablation-no_reflection,4,5.0,8.375,0.15,0.8366666666666667,-0.004646464646464692,,,,filled_from_existing_data
+Learning,Outcome only memory,rebuttal-llm-v1-reflection-ablation-outcome_only,4,8.75,8.375,0.15,0.86,-0.0012121212121212121,,,,filled_from_existing_data
+Negotiated,Full reflection,rebuttal-llm-v1-original-gpt4o,100,4.230675,,,,,0.1225,5.03,4.20665,filled_from_existing_data
+Negotiated,Full reflection (same-subset),rebuttal-llm-v1-original-gpt4o,20,4.65625,,,,,0.0375,6.05,9.003125,filled_from_existing_data
+Negotiated,Neutral reflection,rebuttal-llm-v1-reflection-negotiated-neutral,20,5.57825,,,,,0.725,6.05,5.1915,filled_from_existing_data
+Negotiated,Skip reflection,rebuttal-llm-v1-reflection-negotiated-skip,20,9.158125,,,,,0.725,8.0,3.7712500000000007,filled_from_existing_data

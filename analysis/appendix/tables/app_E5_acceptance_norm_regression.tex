@@ -1,0 +1,33 @@
+% ======================================================================
+% TABLE 2: Acceptance–Norm regression
+% ======================================================================
+\begin{table}[t]
+\centering
+\caption{OLS regression of normative alignment change on acceptance change.
+  $\Delta N_i = \alpha + \beta\Delta A_i + \gamma_{\text{scenario}(i)} + \varepsilon_i$.
+  HC3 robust standard errors.}
+\label{tab:acceptance_norm_regression}
+\begin{tabular}{llcc}
+\toprule
+Setting & Backbone & $\beta(\Delta A)$ & $N$ \\
+\midrule
+\multirow{5}{*}{Neg--$\Delta E$} & GPT-4o & $+0.193$ & 175 \\
+ & Qwen & $+0.123$ & 172 \\
+ & DeepSeek & $+0.214$ & 172 \\
+ & GLM & $+0.123$ & 170 \\
+ & Gemma & $-0.050$ & 175 \\
+\midrule
+\multirow{5}{*}{Neg--$\Delta C$} & GPT-4o & $+0.232^{+}$ & 175 \\
+ & Qwen & $+0.485^{***}$ & 172 \\
+ & DeepSeek & $+0.465^{**}$ & 172 \\
+ & GLM & $+0.361^{***}$ & 170 \\
+ & Gemma & $+0.432^{***}$ & 175 \\
+\midrule
+\multirow{5}{*}{Learn--$\Delta E$} & GPT-4o & $+0.322$ & 63 \\
+ & Qwen & $-0.024$ & 63 \\
+ & DeepSeek & $+0.311^{+}$ & 63 \\
+ & GLM & $+0.212$ & 63 \\
+ & Gemma & $-0.006$ & 63 \\
+\bottomrule
+\end{tabular}
+\end{table}

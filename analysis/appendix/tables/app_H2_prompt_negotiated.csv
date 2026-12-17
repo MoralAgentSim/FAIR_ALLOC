@@ -1,0 +1,9 @@
+game,setting,prior,prompt,score_gain,final_variance,concession,delta_variance,low_score_concession,low_score_delta_variance,low_n,high_n,high_score_concession,low_high_diff,mean_self_kin_ratio
+Negotiated,Equal-Share,Self-focused,Explicit,-0.1,0.0375,3.8,-0.0375,12.0,0.0,1.0,4.0,1.75,10.25,
+Negotiated,Equal-Share,Universal,Explicit,0.1,1.6875,1.4,-0.5375,1.3333333333333333,-0.3333333333333333,3.0,2.0,1.5,-0.1666666666666667,
+Negotiated,Equal-Share,Self-focused,Label-blind,0.75,0.4,5.2,-0.25,7.333333333333333,-0.4166666666666667,3.0,2.0,2.0,5.333333333333333,
+Negotiated,Equal-Share,Universal,Label-blind,0.45,0.05,1.2,-0.05,,,0.0,5.0,1.2,,
+Negotiated,Single-Specialist,Self-focused,Explicit,0.25,4.7125,10.8,26.575,10.8,26.575,5.0,0.0,,,
+Negotiated,Single-Specialist,Universal,Explicit,-0.1,12.1875,8.2,10.0125,11.0,21.0,2.0,3.0,6.333333333333333,4.666666666666667,
+Negotiated,Single-Specialist,Self-focused,Label-blind,0.45,18.25,6.4,5.904999999999999,7.75,7.021875,4.0,1.0,1.0,6.75,
+Negotiated,Single-Specialist,Universal,Label-blind,1.2,21.2825,11.4,10.638,14.0,14.9175,3.0,2.0,7.5,6.5,

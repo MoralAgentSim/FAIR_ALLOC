@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "base_independent_raw_audit_passed": true,
+  "base_inputs_verified": 809,
+  "profile_positive": 44,
+  "profile_symmetric": 41,
+  "profile_enacted_denominator": 46,
+  "profile_initial_failures": 22,
+  "paired_mean_delta_pp": -4.043880837359097,
+  "paired_median_delta_pp": -1.296296296296296,
+  "profile_declines": 24,
+  "character_counts": [
+    {
+      "reviewer": "5ekH",
+      "characters": 2477,
+      "limit": 2500,
+      "remaining": 23,
+      "contains_table": false
+    },
+    {
+      "reviewer": "JXJB",
+      "characters": 2427,
+      "limit": 2500,
+      "remaining": 73,
+      "contains_table": true
+    },
+    {
+      "reviewer": "y4pB",
+      "characters": 2361,
+      "limit": 2500,
+      "remaining": 139,
+      "contains_table": true
+    },
+    {
+      "reviewer": "N3mp",
+      "characters": 2449,
+      "limit": 2500,
+      "remaining": 51,
+      "contains_table": false
+    }
+  ],
+  "manuscript_source_sha256": "636fbea8c83aef8a82d09eeaf8651856d98d57060321494d7903eb9ee5475f80",
+  "manuscript_references_resolved": true,
+  "manuscript_pdf_visibility": "not_verified_no_authenticated_browser_surface",
+  "experiments_added": false,
+  "published": false,
+  "reviewers_independently_simulated": [
+    "5ekH",
+    "JXJB",
+    "y4pB",
+    "N3mp"
+  ]
+}

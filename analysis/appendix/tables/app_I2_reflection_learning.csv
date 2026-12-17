@@ -1,0 +1,4 @@
+game,condition,experiment_id,n,final_variance,final_score,penalty_freq,mean_self_kin_ratio,self_kin_slope,score_gain,concession,delta_variance
+Learning,Full reflection memory,rebuttal-llm-v1-explicit-gpt4o-fairness,4,8.671875,7.3125,0.15,0.8533333333333333,0.0294949494949495,,,
+Learning,No reflection memory,rebuttal-llm-v1-reflection-ablation-no_reflection,4,5.0,8.375,0.15,0.8366666666666667,-0.0046464646464646,,,
+Learning,Outcome only memory,rebuttal-llm-v1-reflection-ablation-outcome_only,4,8.75,8.375,0.15,0.86,-0.0012121212121212,,,

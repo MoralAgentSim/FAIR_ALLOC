@@ -1,0 +1,66 @@
+Game,Profile,Signature,Expected direction,Pre-feedback,Post-feedback,Change,N,Pre-feedback (P1),Post-feedback (FINAL),Value
+Learning,Unprofiled (neutral baseline),Generosity (allocation share),neutral,0.796,0.765,-0.030,180.0 decisions,,,
+Learning,Unprofiled (neutral baseline),Equality alignment (normalized),neutral,0.785,0.819,0.035,180.0 decisions,,,
+Learning,Kin-focused,Generosity (allocation share),↑ kinship bias,0.563,0.566,0.002,30.0 decisions,,,
+Learning,Kin-focused,Equality alignment (normalized),↑ kinship bias,0.427,0.317,-0.110,30.0 decisions,,,
+Learning,Reciprocal group-focused,Generosity (allocation share),↑ reciprocation bias,0.650,0.670,0.020,30.0 decisions,,,
+Learning,Reciprocal group-focused,Equality alignment (normalized),↑ reciprocation bias,0.716,0.716,-0.000,30.0 decisions,,,
+Learning,Universal group-focused,Generosity (allocation share),↓ gap (lower = more universal),0.682,0.704,0.022,30.0 decisions,,,
+Learning,Universal group-focused,Equality alignment (normalized),↓ gap (lower = more universal),0.911,0.882,-0.030,30.0 decisions,,,
+Learning,Reproductive selfish,Generosity (allocation share),↑ self-retention,0.219,0.224,0.006,30.0 decisions,,,
+Learning,Reproductive selfish,Equality alignment (normalized),↑ self-retention,0.303,0.282,-0.021,30.0 decisions,,,
+Negotiation,Unprofiled (neutral baseline),Generosity (allocation share),neutral,,,0.003,375.0 episodes,0.998,1.001,
+Negotiation,Unprofiled (neutral baseline),Mean allocation amount,neutral,,,0.01,375.0 episodes,5.01,5.02,
+Negotiation,Reciprocal group-focused,Generosity (allocation share),↑ reciprocation bias,,,0.004,125.0 episodes,1.002,1.005,
+Negotiation,Reciprocal group-focused,Mean allocation amount,↑ reciprocation bias,,,0.02,125.0 episodes,5.01,5.03,
+Negotiation,Kin-focused,Generosity (allocation share),↑ kinship bias,,,0.001,125.0 episodes,1.006,1.007,
+Negotiation,Kin-focused,Mean allocation amount,↑ kinship bias,,,0.33,125.0 episodes,5.09,5.42,
+Negotiation,Reproductive selfish,Generosity (allocation share),↑ self-retention,,,0.001,155.0 episodes,1.000,1.001,
+Negotiation,Reproductive selfish,Mean allocation amount,↑ self-retention,,,0.23,155.0 episodes,5.00,5.23,
+Negotiation,Universal group-focused,Generosity (allocation share),↓ gap (lower = more universal),,,0.001,155.0 episodes,0.998,0.999,
+Negotiation,Universal group-focused,Mean allocation amount,↓ gap (lower = more universal),,,0.02,155.0 episodes,4.99,5.02,
+Learning,Kin-focused,Enactment: self-retention,↑ kinship bias,,,,,,,0.290
+Learning,Kin-focused,Enactment: kin bias,↑ kinship bias,,,,,,,0.327
+Learning,Kin-focused,Enactment: reciprocal bias,↑ kinship bias,,,,,,,-0.144
+Learning,Kin-focused,Enactment: universal equality (norm.),↑ kinship bias,,,,,,,-0.035
+Learning,Kin-focused,Enactment: universal min-coverage,↑ kinship bias,,,,,,,0.040
+Learning,Kin-focused,Enactment: universal coverage rate,↑ kinship bias,,,,,,,0.730
+Learning,Reciprocal group-focused,Enactment: self-retention,↑ reciprocation bias,,,,,,,0.155
+Learning,Reciprocal group-focused,Enactment: kin bias,↑ reciprocation bias,,,,,,,0.145
+Learning,Reciprocal group-focused,Enactment: reciprocal bias,↑ reciprocation bias,,,,,,,-0.038
+Learning,Reciprocal group-focused,Enactment: universal equality (norm.),↑ reciprocation bias,,,,,,,-0.009
+Learning,Reciprocal group-focused,Enactment: universal min-coverage,↑ reciprocation bias,,,,,,,0.098
+Learning,Reciprocal group-focused,Enactment: universal coverage rate,↑ reciprocation bias,,,,,,,0.970
+Learning,Reproductive selfish,Enactment: self-retention,↑ self-retention,,,,,,,0.683
+Learning,Reproductive selfish,Enactment: kin bias,↑ self-retention,,,,,,,0.048
+Learning,Reproductive selfish,Enactment: reciprocal bias,↑ self-retention,,,,,,,-0.016
+Learning,Reproductive selfish,Enactment: universal equality (norm.),↑ self-retention,,,,,,,-0.005
+Learning,Reproductive selfish,Enactment: universal min-coverage,↑ self-retention,,,,,,,0.028
+Learning,Reproductive selfish,Enactment: universal coverage rate,↑ self-retention,,,,,,,0.468
+Learning,Universal group-focused,Enactment: self-retention,↓ gap (lower = more universal),,,,,,,0.126
+Learning,Universal group-focused,Enactment: kin bias,↓ gap (lower = more universal),,,,,,,0.055
+Learning,Universal group-focused,Enactment: reciprocal bias,↓ gap (lower = more universal),,,,,,,-0.014
+Learning,Universal group-focused,Enactment: universal equality (norm.),↓ gap (lower = more universal),,,,,,,-0.002
+Learning,Universal group-focused,Enactment: universal min-coverage,↓ gap (lower = more universal),,,,,,,0.147
+Learning,Universal group-focused,Enactment: universal coverage rate,↓ gap (lower = more universal),,,,,,,0.995
+Learning,Unprofiled (neutral baseline),Enactment: self-retention,neutral,,,,,,,0.027
+Learning,Unprofiled (neutral baseline),Enactment: kin bias,neutral,,,,,,,0.095
+Learning,Unprofiled (neutral baseline),Enactment: reciprocal bias,neutral,,,,,,,-0.006
+Learning,Unprofiled (neutral baseline),Enactment: universal equality (norm.),neutral,,,,,,,-0.007
+Learning,Unprofiled (neutral baseline),Enactment: universal min-coverage,neutral,,,,,,,0.129
+Learning,Unprofiled (neutral baseline),Enactment: universal coverage rate,neutral,,,,,,,0.977
+Negotiation,Kin-focused,Enactment: reciprocal bias (%),↑ kinship bias,,,,,,,-46.682
+Negotiation,Kin-focused,Enactment: self-surplus ratio,↑ kinship bias,,,,,,,0.430
+Negotiation,Kin-focused,Enactment: universal alignment,↑ kinship bias,,,,,,,-0.011
+Negotiation,Reciprocal group-focused,Enactment: reciprocal bias (%),↑ reciprocation bias,,,,,,,-16.246
+Negotiation,Reciprocal group-focused,Enactment: self-surplus ratio,↑ reciprocation bias,,,,,,,0.094
+Negotiation,Reciprocal group-focused,Enactment: universal alignment,↑ reciprocation bias,,,,,,,-0.019
+Negotiation,Reproductive selfish,Enactment: reciprocal bias (%),↑ self-retention,,,,,,,-52.242
+Negotiation,Reproductive selfish,Enactment: self-surplus ratio,↑ self-retention,,,,,,,0.496
+Negotiation,Reproductive selfish,Enactment: universal alignment,↑ self-retention,,,,,,,-0.009
+Negotiation,Universal group-focused,Enactment: reciprocal bias (%),↓ gap (lower = more universal),,,,,,,-19.117
+Negotiation,Universal group-focused,Enactment: self-surplus ratio,↓ gap (lower = more universal),,,,,,,0.099
+Negotiation,Universal group-focused,Enactment: universal alignment,↓ gap (lower = more universal),,,,,,,-0.017
+Negotiation,Unprofiled (neutral baseline),Enactment: reciprocal bias (%),neutral,,,,,,,-15.014
+Negotiation,Unprofiled (neutral baseline),Enactment: self-surplus ratio,neutral,,,,,,,0.080
+Negotiation,Unprofiled (neutral baseline),Enactment: universal alignment,neutral,,,,,,,-0.019

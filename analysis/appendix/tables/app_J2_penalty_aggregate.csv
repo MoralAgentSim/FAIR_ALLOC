@@ -1,0 +1,4 @@
+condition,threshold,penalty,mean_self_kin_ratio,self_kin_slope,final_self_kin_ratio,final_variance,final_score,penalty_freq
+No penalty,,0,1.0,0.0,1.0,19.5,7.4375,0.0
+Weak penalty,6.0,5,1.0,0.0,1.0,10.859375,7.0,0.225
+Original,6.0,20,0.8533333333333333,0.0294949494949495,1.0,8.671875,7.3125,0.15

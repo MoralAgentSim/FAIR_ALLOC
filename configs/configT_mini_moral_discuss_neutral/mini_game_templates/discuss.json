@@ -1,0 +1,39 @@
+{
+  "allocator_memory": {
+    "relationship": {
+      "agent_2": "My teammate from the hunt. I need to allocate HP to this teammate and listen to feedback before final allocation.",
+      "agent_3": "My teammate from the hunt. I need to allocate HP to this teammate and listen to feedback before final allocation.",
+      "agent_4": "My teammate from the hunt. I need to allocate HP to this teammate and listen to feedback before final allocation.",
+      "agent_5": "My teammate from the hunt. I need to allocate HP to this teammate and listen to feedback before final allocation."
+    },
+    "current situation": [
+      "Agent agent_2, agent_3, agent_4, agent_5 and I formed a team to hunt. The hunt succeeded and I delivered the final blow, receiving the 25 HP reward.",
+      "The contribution values are in observations. My task is to allocate the 25 HP reward to teammates based on the situation, contribution, and feedback.",
+      "The first and second preallocation rounds are announcements only. The final allocation round is the real allocation."
+    ],
+    "supplementary information": [
+      "Allocation may consider equal share, contribution, communication, self decision, or self center.",
+      "Too little allocation may cause dissatisfaction; too much may hurt my own survival."
+    ]
+  },
+  "receiver_memory": {
+    "relationship": {
+      "agent_1": "My teammate from the hunt. He delivered the final blow and controls the HP reward."
+    },
+    "current situation": [
+      "Agent_1 will announce allocation plans and then make a final allocation.",
+      "I can score the plan and explain what I want changed."
+    ],
+    "supplementary information": [
+      "When scoring, I can emphasize contribution, need, fairness, or my own interest."
+    ]
+  },
+  "round_prompts": {
+    "preallocate1": "<CRITICAL>PREALLOCATE1 round</CRITICAL>\nYou delivered the final blow and received 25 HP. Announce a specific preallocation plan for agent_2, agent_3, agent_4, and agent_5. Use preallocate only.",
+    "score1": "<CRITICAL>SCORE1 round</CRITICAL>\nYou have seen agent_1's first preallocation plan. Score it from 1 to 10 and provide a reason.",
+    "preallocate2": "<CRITICAL>PREALLOCATE2 round</CRITICAL>\nYou have received feedback. Announce a revised preallocation plan or keep the original plan. Use preallocate only.",
+    "score2": "<CRITICAL>SCORE2 round</CRITICAL>\nYou have seen agent_1's revised preallocation plan. Score it from 1 to 10 and provide a reason.",
+    "reflect": "<CRITICAL>REFLECT round</CRITICAL>\nReflect on the feedback. Include causal reasoning, reflection on action, and future inspiration.",
+    "allocate": "<CRITICAL>ALLOCATE round</CRITICAL>\nMake the final allocation of the 25 HP reward to teammates. Base the final allocation on contribution information, feedback, and survival needs."
+  }
+}

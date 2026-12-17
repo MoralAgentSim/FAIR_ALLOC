@@ -1,0 +1,15 @@
+table,status,rows
+R1,filled_from_existing_data,10
+R2,filled_from_existing_data,2
+R2,not_applicable_learning_log_schema,1
+R2,partial_existing_baseline_only,1
+R3,filled_from_existing_data,3
+R5,filled_from_existing_data,6
+R6,filled_from_existing_data,4
+R7,filled_from_existing_data,2
+R8,filled_from_existing_data,5
+R8,partial_missing_final_allocation,2
+Z1b,filled_from_existing_data,8
+Z4a,filled_from_existing_data,12
+Z4b,filled_from_existing_data,3
+R4,filled_from_existing_data,12

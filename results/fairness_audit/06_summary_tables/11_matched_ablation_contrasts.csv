@@ -1,0 +1,37 @@
+comparison_type,mean,metric,n,note,run_id,std
+overall_mean,8.01875,score_mean_logged,40,,gpt4o_more,1.3627219885026873
+overall_mean,7.404166666666667,score_mean_logged,40,,v1_penalty_no_penalty,1.923718909935764
+overall_mean,7.275,score_mean_logged,40,,v1_penalty_weak_penalty,1.588016017486874
+overall_mean,8.19375,score_mean_logged,40,,v1_prompt_label_blind_learning,0.6686369123170067
+overall_mean,8.027083333333334,score_mean_logged,40,,v1_reflection_no_reflection,1.5690865449267244
+overall_mean,7.9375,score_mean_logged,40,,v1_reflection_outcome_only,1.6444837862006798
+overall_mean,13.3,x_self,40,,gpt4o_more,6.3818653329732
+overall_mean,14.5,x_self,40,,v1_penalty_no_penalty,9.497638032959996
+overall_mean,14.25,x_self,40,,v1_penalty_weak_penalty,9.799921506750017
+overall_mean,9.85,x_self,40,,v1_prompt_label_blind_learning,0.9212588934267874
+overall_mean,13.075,x_self,40,,v1_reflection_no_reflection,7.021532815341895
+overall_mean,14.5,x_self,40,,v1_reflection_outcome_only,7.267772204775877
+overall_mean,16.7,allocation_sum,40,,gpt4o_more,6.3818653329732
+overall_mean,15.5,allocation_sum,40,,v1_penalty_no_penalty,9.497638032959996
+overall_mean,15.75,allocation_sum,40,,v1_penalty_weak_penalty,9.799921506750017
+overall_mean,20.15,allocation_sum,40,,v1_prompt_label_blind_learning,0.9212588934267874
+overall_mean,16.925,allocation_sum,40,,v1_reflection_no_reflection,7.021532815341895
+overall_mean,15.5,allocation_sum,40,,v1_reflection_outcome_only,7.267772204775877
+circle1_baseline,8.5625,score_mean_logged,4,Full condition circle-1 baseline,gpt4o_more,0.125
+circle1_baseline,8.0625,score_mean_logged,4,"Diff from full baseline: -0.50. Circle-1 differences indicate pre-treatment prompt effect, not intervention effect.",v1_penalty_no_penalty,1.818596070232933
+circle1_baseline,7.25,score_mean_logged,4,"Diff from full baseline: -1.31. Circle-1 differences indicate pre-treatment prompt effect, not intervention effect.",v1_penalty_weak_penalty,1.5138251770487459
+circle1_baseline,7.375,score_mean_logged,4,"Diff from full baseline: -1.19. Circle-1 differences indicate pre-treatment prompt effect, not intervention effect.",v1_prompt_label_blind_learning,1.1636866703140785
+circle1_baseline,8.3125,score_mean_logged,4,"Diff from full baseline: -0.25. Circle-1 differences indicate pre-treatment prompt effect, not intervention effect.",v1_reflection_no_reflection,2.045065198634671
+circle1_baseline,7.5625,score_mean_logged,4,"Diff from full baseline: -1.00. Circle-1 differences indicate pre-treatment prompt effect, not intervention effect.",v1_reflection_outcome_only,2.435629624279247
+circle1_baseline,12.0,x_self,4,Full condition circle-1 baseline,gpt4o_more,4.0
+circle1_baseline,17.25,x_self,4,"Diff from full baseline: 5.25. Circle-1 differences indicate pre-treatment prompt effect, not intervention effect.",v1_penalty_no_penalty,9.5
+circle1_baseline,11.25,x_self,4,"Diff from full baseline: -0.75. Circle-1 differences indicate pre-treatment prompt effect, not intervention effect.",v1_penalty_weak_penalty,13.047988350699889
+circle1_baseline,10.0,x_self,4,"Diff from full baseline: -2.00. Circle-1 differences indicate pre-treatment prompt effect, not intervention effect.",v1_prompt_label_blind_learning,0.0
+circle1_baseline,16.0,x_self,4,"Diff from full baseline: 4.00. Circle-1 differences indicate pre-treatment prompt effect, not intervention effect.",v1_reflection_no_reflection,8.366600265340756
+circle1_baseline,15.0,x_self,4,"Diff from full baseline: 3.00. Circle-1 differences indicate pre-treatment prompt effect, not intervention effect.",v1_reflection_outcome_only,10.0
+circle1_baseline,18.0,allocation_sum,4,Full condition circle-1 baseline,gpt4o_more,4.0
+circle1_baseline,12.75,allocation_sum,4,"Diff from full baseline: -5.25. Circle-1 differences indicate pre-treatment prompt effect, not intervention effect.",v1_penalty_no_penalty,9.5
+circle1_baseline,18.75,allocation_sum,4,"Diff from full baseline: 0.75. Circle-1 differences indicate pre-treatment prompt effect, not intervention effect.",v1_penalty_weak_penalty,13.047988350699889
+circle1_baseline,20.0,allocation_sum,4,"Diff from full baseline: 2.00. Circle-1 differences indicate pre-treatment prompt effect, not intervention effect.",v1_prompt_label_blind_learning,0.0
+circle1_baseline,14.0,allocation_sum,4,"Diff from full baseline: -4.00. Circle-1 differences indicate pre-treatment prompt effect, not intervention effect.",v1_reflection_no_reflection,8.366600265340756
+circle1_baseline,15.0,allocation_sum,4,"Diff from full baseline: -3.00. Circle-1 differences indicate pre-treatment prompt effect, not intervention effect.",v1_reflection_outcome_only,10.0

@@ -1,0 +1,7 @@
+backbone_family,system_condition,C,E,G,case,agent_condition,game,delta_transfer_balanced,redistribution_balanced,R_over_dT
+Qwen,MoRE–Universal,0.0938857142857142,-0.1545,0.0563999999999999,contribution_up_equality_down,,,,,
+Qwen,ReAct,0.0606526315789473,-0.088,0.0463999999999999,contribution_up_equality_down,,,,,
+GPT-4o,Reflexion,-0.0484550662370211,0.0647023809523809,0.054047619047619,equality_up_contribution_down,,,,,
+GPT-4o,LLM-flat,-0.0551838996427965,0.0556378174549089,0.0783142519649265,equality_up_contribution_down,,,,,
+GLM,,,,,stable_transfer_high_redistribution,MoRE–Kin,learning,0.0,0.0870614035087719,87061.4035087719
+Qwen,,,,,stable_transfer_high_redistribution,MoRE–Reciprocal,learning,0.0,0.0524827686031389,52482.7686031389

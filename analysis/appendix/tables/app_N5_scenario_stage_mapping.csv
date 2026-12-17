@@ -1,0 +1,13 @@
+new_name,old_name,kind
+Low,Allocator-Light,scenario
+Medium,Equal-Share,scenario
+High,Allocator-Heavy,scenario
+Single-spec.,Single-Specialist,scenario
+Hitchhike,Free-Rider,scenario
+P1,First Allocating,stage
+P2,Second Allocating,stage
+Final,Final Allocating,stage
+Kin,Kin-Focused,learning_profile
+Reciprocal,Reciprocal,learning_profile
+Universal,Universal,learning_profile
+Selfish,Reproductive Selfish,learning_profile

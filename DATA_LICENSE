@@ -1,0 +1,6 @@
+Data and derived artifacts (tables, figure data, rendered figures) are released
+under the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+The human survey file in data/human/ is an anonymized release of item ratings
+collected for the study; see docs/DATA_CARD.md for the scope and ethics notes.

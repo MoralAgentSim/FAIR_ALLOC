@@ -1,0 +1,11 @@
+game,backbone_family,n_experiments,api_calls,valid_records,parse_errors,tokens_estimated,cost_estimated
+learning,DeepSeek,4,160,160,0,NA,NA
+learning,GLM,4,160,160,0,NA,NA
+learning,GPT-4o,9,360,360,0,NA,NA
+learning,Gemma,4,160,160,0,NA,NA
+learning,Qwen,4,160,160,0,NA,NA
+negotiation,DeepSeek,4,1025,1025,0,NA,NA
+negotiation,GLM,4,1025,1025,0,NA,NA
+negotiation,GPT-4o,7,1365,1365,0,NA,NA
+negotiation,Gemma,4,1025,1025,0,NA,NA
+negotiation,Qwen,4,1025,1025,0,NA,NA

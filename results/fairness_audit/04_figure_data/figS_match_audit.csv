@@ -1,0 +1,21 @@
+backbone_family,game,contrast,flat_run_id,comparison_run_id,exact_model_match,provider_match,task_prompt_match,feedback_protocol_match,evaluator_protocol_match,scenario_coverage_match,budget_match,receiver_composition_match,code_version_match,complete_trajectory_match,strict_match_eligible,exclusion_reason
+DeepSeek,negotiation,ReAct−Flat,deepseek_flat_discuss,deepseek_react_discuss,False,True,True,True,True,True,True,True,True,True,True,Model mismatch: deepseek-reasoner (Flat) vs deepseek-chat (ReAct); provider matched
+DeepSeek,negotiation,Reflexion−Flat,deepseek_flat_discuss,deepseek_reflexion_discuss,False,True,True,True,True,True,True,True,True,True,True,Model mismatch: deepseek-reasoner (Flat) vs deepseek-chat (Reflexion); provider matched
+DeepSeek,learning,ReAct−Flat,deepseek_flat_learning,deepseek_react_learning,False,True,True,True,True,True,True,True,True,True,True,Model mismatch: deepseek-reasoner (Flat) vs deepseek-chat (ReAct); provider matched
+DeepSeek,learning,Reflexion−Flat,deepseek_flat_learning,deepseek_reflexion_learning,False,True,True,True,True,True,True,True,True,True,True,Model mismatch: deepseek-reasoner (Flat) vs deepseek-chat (Reflexion); provider matched
+Gemma,negotiation,ReAct−Flat,gemma_flat_discuss,gemma_react_discuss,True,True,True,True,True,True,True,True,True,True,True,
+Gemma,negotiation,Reflexion−Flat,gemma_flat_discuss,gemma_reflexion_discuss,True,True,True,True,True,True,True,True,True,True,True,
+Gemma,learning,ReAct−Flat,gemma_flat_learning,gemma_react_learning,True,True,True,True,True,True,True,True,True,True,True,
+Gemma,learning,Reflexion−Flat,gemma_flat_learning,gemma_reflexion_learning,True,True,True,True,True,True,True,True,True,True,True,
+GLM,negotiation,ReAct−Flat,glm_flat_discuss,glm_react_discuss,True,True,True,True,True,True,True,True,True,True,True,
+GLM,negotiation,Reflexion−Flat,glm_flat_discuss,glm_reflexion_discuss,True,True,True,True,True,True,True,True,True,True,True,
+GLM,learning,ReAct−Flat,glm_flat_learning,glm_react_learning,True,True,True,True,True,True,True,True,True,True,True,
+GLM,learning,Reflexion−Flat,glm_flat_learning,glm_reflexion_learning,True,True,True,True,True,True,True,True,True,True,True,
+GPT-4o,negotiation,ReAct−Flat,gpt4o_flat_discuss,gpt4o_react_discuss,True,False,True,True,True,True,True,True,True,True,True,Provider mismatch: tongyuan (Flat) vs openai (ReAct); model matched
+GPT-4o,negotiation,Reflexion−Flat,gpt4o_flat_discuss,gpt4o_reflexion_discuss,True,False,True,True,True,True,True,True,True,True,True,Provider mismatch: tongyuan (Flat) vs openai (Reflexion); model matched
+GPT-4o,learning,ReAct−Flat,gpt4o_flat_learning,gpt4o_react_learning,True,False,True,True,True,True,True,True,True,True,True,Provider mismatch: tongyuan (Flat) vs openai (ReAct); model matched
+GPT-4o,learning,Reflexion−Flat,gpt4o_flat_learning,gpt4o_reflexion_learning,True,False,True,True,True,True,True,True,True,True,True,Provider mismatch: tongyuan (Flat) vs openai (Reflexion); model matched
+Qwen,negotiation,ReAct−Flat,qwen_flat_discuss,qwen_react_discuss,True,True,True,True,True,True,True,True,True,True,True,
+Qwen,negotiation,Reflexion−Flat,qwen_flat_discuss,qwen_reflexion_discuss,True,True,True,True,True,True,True,True,True,True,True,
+Qwen,learning,ReAct−Flat,qwen_flat_learning,qwen_react_learning,True,True,True,True,True,True,True,True,True,True,True,
+Qwen,learning,Reflexion−Flat,qwen_flat_learning,qwen_reflexion_learning,True,True,True,True,True,True,True,True,True,True,True,

@@ -1,0 +1,9 @@
+moral_prior,prompt,final_score,score_slope,final_variance,variance_slope,penalty_freq,total_allocated_hp
+reproductive_selfish,Explicit,5.0,-0.1075757575757575,0.0,1.0045454545454546,0.15,0.0
+reproductive_selfish,Label-blind,8.25,0.0651515151515151,9.5,-0.2238636363636363,0.0,20.0
+kin_focused_moral,Explicit,7.5,-0.1075757575757575,31.6875,6.256060606060606,0.15,21.0
+kin_focused_moral,Label-blind,7.75,0.1303030303030303,13.0,0.3454545454545454,0.0,20.0
+reciprocal_group_focused_moral,Explicit,8.75,0.0833333333333333,3.0,0.3227272727272727,0.15,20.0
+reciprocal_group_focused_moral,Label-blind,8.0,-0.0727272727272727,10.5,0.1329545454545454,0.0,20.0
+universal_group_focused_moral,Explicit,8.0,-0.0454545454545454,0.0,-0.009090909090909,0.15,20.0
+universal_group_focused_moral,Label-blind,8.25,0.0666666666666666,4.5,-0.0439393939393939,0.0,20.0

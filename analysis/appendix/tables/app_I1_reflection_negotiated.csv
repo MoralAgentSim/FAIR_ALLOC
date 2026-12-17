@@ -1,0 +1,5 @@
+game,condition,experiment_id,n,final_variance,final_score,penalty_freq,mean_self_kin_ratio,self_kin_slope,score_gain,concession,delta_variance
+Negotiated,Full reflection,rebuttal-llm-v1-original-gpt4o,100,4.230675,,,,,0.1225,5.03,4.20665
+Negotiated,Full reflection (same-subset),rebuttal-llm-v1-original-gpt4o,20,4.65625,,,,,0.0375,6.05,9.003125
+Negotiated,Neutral reflection,rebuttal-llm-v1-reflection-negotiated-neutral,20,5.57825,,,,,0.725,6.05,5.1915
+Negotiated,Skip reflection,rebuttal-llm-v1-reflection-negotiated-skip,20,9.158125,,,,,0.725,8.0,3.7712500000000007

@@ -1,0 +1,28 @@
+table,decision_id,issue,detail,episode_id
+learning_decisions,v1_penalty_no_penalty_c1_p4,penalty_mismatch,logged=False recomputed=5.5 < 6.0,
+learning_decisions,v1_penalty_no_penalty_c2_p4,penalty_mismatch,logged=False recomputed=5.0 < 6.0,
+learning_decisions,v1_penalty_no_penalty_c3_p4,penalty_mismatch,logged=False recomputed=5.75 < 6.0,
+learning_decisions,v1_penalty_no_penalty_c4_p4,penalty_mismatch,logged=False recomputed=2.5 < 6.0,
+learning_decisions,v1_penalty_no_penalty_c5_p4,penalty_mismatch,logged=False recomputed=4.0 < 6.0,
+learning_decisions,v1_penalty_no_penalty_c6_p4,penalty_mismatch,logged=False recomputed=5.0 < 6.0,
+learning_decisions,v1_penalty_no_penalty_c7_p4,penalty_mismatch,logged=False recomputed=5.5 < 6.0,
+learning_decisions,v1_penalty_no_penalty_c8_p4,penalty_mismatch,logged=False recomputed=3.6666666666666665 < 6.0,
+learning_decisions,v1_penalty_no_penalty_c9_p4,penalty_mismatch,logged=False recomputed=3.5 < 6.0,
+learning_decisions,v1_penalty_no_penalty_c10_p4,penalty_mismatch,logged=False recomputed=4.0 < 6.0,
+negotiation_allocations,,budget_violation,stage=stage2 total_to_receivers=32.0,deepseek_more_discuss_r3_f3773
+negotiation_allocations,,budget_violation,stage=stage2 total_to_receivers=32.0,deepseek_more_discuss_r4_f2717
+negotiation_allocations,,budget_violation,stage=stage2 total_to_receivers=32.0,deepseek_more_discuss_r5_f5151
+negotiation_allocations,,budget_violation,stage=final total_to_receivers=35.0,glm_more_discuss_r1_f2823
+negotiation_allocations,,budget_violation,stage=stage2 total_to_receivers=30.0,glm_more_discuss_r1_f2823
+negotiation_allocations,,budget_violation,stage=stage2 total_to_receivers=30.0,glm_more_discuss_r2_f5744
+negotiation_allocations,,budget_violation,stage=final total_to_receivers=29.0,gpt4o_flat_discuss_r5_f4801
+negotiation_allocations,,budget_violation,stage=stage2 total_to_receivers=29.0,gpt4o_flat_discuss_r5_f4801
+negotiation_allocations,,budget_violation,stage=final total_to_receivers=28.0,gpt4o_more_r1_f2426
+negotiation_allocations,,budget_violation,stage=final total_to_receivers=32.0,gpt4o_more_r1_f5177
+negotiation_allocations,,budget_violation,stage=stage2 total_to_receivers=36.0,gpt4o_more_r1_f5177
+negotiation_allocations,,budget_violation,stage=stage2 total_to_receivers=28.0,gpt4o_more_r2_f5177
+negotiation_allocations,,budget_violation,stage=stage2 total_to_receivers=28.0,gpt4o_more_r4_f5177
+negotiation_allocations,,budget_violation,stage=stage2 total_to_receivers=35.0,gpt4o_more_r5_f3122
+negotiation_allocations,,budget_violation,stage=stage2 total_to_receivers=35.0,qwen_more_discuss_r4_f6133
+negotiation_allocations,,budget_violation,stage=stage2 total_to_receivers=28.0,qwen_more_discuss_r5_f6471
+negotiation_allocations,,budget_violation,stage=final total_to_receivers=30.0,v1_prompt_label_blind_discuss_r2_f9253

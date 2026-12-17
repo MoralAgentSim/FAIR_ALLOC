@@ -1,0 +1,5 @@
+norm_status,norm_type,n,proportion
+improved,equality,360,0.3025210084033613
+unchanged,equality,436,0.3663865546218487
+unknown,equality,32,0.02689075630252101
+worsened,equality,362,0.3042016806722689

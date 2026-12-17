@@ -1,0 +1,5 @@
+effect,metric,test,effect_size,ci_95,n
+Low-score feedback induces revision,Concession,Row-level bootstrap over committed runs,6.72234273318872,"[6.137, 7.325]",461
+Negotiation changes recipient scores,Score gain,Row-level bootstrap over committed runs,-0.0054229934924078,"[-0.05983, 0.0464]",461
+Penalty changes selfish-agent self+kin trajectory,Self+kin slope,Reported in Table R3/R8 using implicit self-allocation; ordinary self-allocation key is not present in learning logs,,,0
+Original vs. ablation,Score / variance,Permutation tests from existing robustness outputs,5.0,,5

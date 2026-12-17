@@ -1,0 +1,7 @@
+game,harness,metric,delta_median,ci_low,ci_high,n_cells,allocator_profile
+learning,ReAct,allocation_sum,-1.2250000000000014,-1.375,0.4750000000000014,5,
+learning,ReAct,allocation_sum,-1.2250000000000014,-1.375,0.4750000000000014,5,unprofiled
+learning,Reflexion,allocation_sum,-0.05000000000000071,-0.8999999999999986,0.25,5,
+learning,Reflexion,allocation_sum,-0.05000000000000071,-0.8999999999999986,0.25,5,unprofiled
+negotiation,ReAct,total_allocated,0.0,-0.16000000000000014,0.0,15,
+negotiation,Reflexion,total_allocated,0.0,-0.120000000000001,0.0,15,

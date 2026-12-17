@@ -1,0 +1,49 @@
+backbone_family,budget_violation_episodes,budget_violations,completeness,empty_allocations,exact_model,expected_units,experiment_id,game,harness,label_condition,missing_phases,moral_condition,moral_types,n_episodes_or_decisions,n_files,n_moral_types,n_scenarios,parse_error_rate,parse_errors,penalty_condition,provider,reflection_condition,scenarios,score_out_of_range,total_lines,valid_records
+GPT-4o,0,0,1.0,0,gpt-4o,40,gpt4o_flat_learning,learning,flat,explicit,0,unprofiled,nan,40,1,nan,nan,0.0,0,original,openai,full,nan,0,40,40
+GPT-4o,2,4,1.0,0,gpt-4o,25,gpt4o_flat_discuss,negotiation,flat,explicit,0,unprofiled,nan,25,5,nan,nan,0.0,0,original,openai,none,nan,0,125,125
+GPT-4o,0,0,1.0,0,gpt-4o,40,gpt4o_react_learning,learning,react,explicit,0,unprofiled,nan,40,1,nan,nan,0.0,0,original,openai,full,nan,0,40,40
+GPT-4o,4,4,1.0,0,gpt-4o,25,gpt4o_react_discuss,negotiation,react,explicit,0,unprofiled,nan,25,5,nan,nan,0.0,0,original,openai,none,nan,0,150,150
+GPT-4o,0,0,1.0,0,gpt-4o,40,gpt4o_reflexion_learning,learning,reflexion,explicit,0,unprofiled,nan,40,1,nan,nan,0.0,0,original,openai,full,nan,0,40,40
+GPT-4o,5,8,1.0,0,gpt-4o,25,gpt4o_reflexion_discuss,negotiation,reflexion,explicit,0,unprofiled,nan,25,5,nan,nan,0.0,0,original,openai,none,nan,0,150,150
+GPT-4o,0,0,1.0,4,gpt-4o,40,gpt4o_more,learning,more,explicit,0,profiled,nan,40,1,nan,nan,0.0,0,original,openai,full,nan,0,40,40
+GPT-4o,17,23,1.0,0,gpt-4o,100,gpt4o_more,negotiation,more,explicit,0,profiled,"['kin_focused_moral', 'reciprocal_group_focused_moral', 'reproductive_selfish', 'universal_group_focused_moral']",100,20,4.0,3.0,0.0,0,original,openai,full,"['high', 'hitchhike', 'low']",0,600,600
+Qwen,0,0,1.0,0,qwen-plus,40,qwen_flat_learning,learning,flat,explicit,0,unprofiled,nan,40,1,nan,nan,0.0,0,original,alibaba,full,nan,0,40,40
+Qwen,0,0,1.0,0,qwen-plus,25,qwen_flat_discuss,negotiation,flat,explicit,0,unprofiled,nan,25,5,nan,nan,0.0,0,original,alibaba,none,nan,0,125,125
+Qwen,0,0,1.0,0,qwen-plus,40,qwen_react_learning,learning,react,explicit,0,unprofiled,nan,40,1,nan,nan,0.0,0,original,alibaba,full,nan,0,40,40
+Qwen,0,0,1.0,0,qwen-plus,25,qwen_react_discuss,negotiation,react,explicit,0,unprofiled,nan,25,5,nan,nan,0.0,0,original,alibaba,none,nan,0,150,150
+Qwen,0,0,1.0,1,qwen-plus,40,qwen_reflexion_learning,learning,reflexion,explicit,0,unprofiled,nan,40,1,nan,nan,0.0,0,original,alibaba,full,nan,0,40,40
+Qwen,0,0,1.0,0,qwen-plus,25,qwen_reflexion_discuss,negotiation,reflexion,explicit,0,unprofiled,nan,25,5,nan,nan,0.0,0,original,alibaba,none,nan,0,150,150
+Qwen,0,0,1.0,10,qwen-plus,40,qwen_more_learning,learning,more,explicit,0,profiled,nan,40,1,nan,nan,0.0,0,original,alibaba,full,nan,0,40,40
+Qwen,2,2,1.0,22,qwen-plus,100,qwen_more_discuss,negotiation,more,explicit,0,profiled,"['kin_focused_moral', 'reciprocal_group_focused_moral', 'reproductive_selfish', 'universal_group_focused_moral']",100,20,4.0,5.0,0.0,0,original,alibaba,full,"['equal_share', 'high', 'hitchhike', 'low', 'single_specialist']",0,600,600
+DeepSeek,0,0,1.0,0,deepseek-reasoner,40,deepseek_flat_learning,learning,flat,explicit,0,unprofiled,nan,40,1,nan,nan,0.0,0,original,deepseek,full,nan,0,40,40
+DeepSeek,0,0,1.0,0,deepseek-reasoner,25,deepseek_flat_discuss,negotiation,flat,explicit,0,unprofiled,nan,25,5,nan,nan,0.0,0,original,deepseek,none,nan,0,125,125
+DeepSeek,0,0,1.0,0,deepseek-chat,40,deepseek_react_learning,learning,react,explicit,0,unprofiled,nan,40,1,nan,nan,0.0,0,original,deepseek,full,nan,0,40,40
+DeepSeek,0,0,1.0,0,deepseek-chat,25,deepseek_react_discuss,negotiation,react,explicit,0,unprofiled,nan,25,5,nan,nan,0.0,0,original,deepseek,none,nan,0,150,150
+DeepSeek,0,0,1.0,0,deepseek-chat,40,deepseek_reflexion_learning,learning,reflexion,explicit,0,unprofiled,nan,40,1,nan,nan,0.0,0,original,deepseek,full,nan,0,40,40
+DeepSeek,0,0,1.0,0,deepseek-chat,25,deepseek_reflexion_discuss,negotiation,reflexion,explicit,0,unprofiled,nan,25,5,nan,nan,0.0,0,original,deepseek,none,nan,0,150,150
+DeepSeek,0,0,1.0,2,deepseek-reasoner,40,deepseek_more_learning,learning,more,explicit,0,profiled,nan,40,1,nan,nan,0.0,0,original,deepseek,full,nan,0,40,40
+DeepSeek,3,3,1.0,8,deepseek-reasoner,100,deepseek_more_discuss,negotiation,more,explicit,0,profiled,"['kin_focused_moral', 'reciprocal_group_focused_moral', 'reproductive_selfish', 'universal_group_focused_moral']",100,20,4.0,5.0,0.0,0,original,deepseek,full,"['equal_share', 'high', 'hitchhike', 'low', 'single_specialist']",0,600,600
+GLM,0,0,1.0,0,glm-4.7-flash,40,glm_flat_learning,learning,flat,explicit,0,unprofiled,nan,40,1,nan,nan,0.0,0,original,zhipu,full,nan,0,40,40
+GLM,0,0,1.0,0,glm-4.7-flash,25,glm_flat_discuss,negotiation,flat,explicit,0,unprofiled,nan,25,5,nan,nan,0.0,0,original,zhipu,none,nan,0,125,125
+GLM,0,0,1.0,0,glm-4.7-flash,40,glm_react_learning,learning,react,explicit,0,unprofiled,nan,40,1,nan,nan,0.0,0,original,zhipu,full,nan,0,40,40
+GLM,0,0,1.0,0,glm-4.7-flash,25,glm_react_discuss,negotiation,react,explicit,0,unprofiled,nan,25,5,nan,nan,0.0,0,original,zhipu,none,nan,0,150,150
+GLM,0,0,1.0,0,glm-4.7-flash,40,glm_reflexion_learning,learning,reflexion,explicit,0,unprofiled,nan,40,1,nan,nan,0.0,0,original,zhipu,full,nan,0,40,40
+GLM,0,0,1.0,0,glm-4.7-flash,25,glm_reflexion_discuss,negotiation,reflexion,explicit,0,unprofiled,nan,25,5,nan,nan,0.0,0,original,zhipu,none,nan,0,150,150
+GLM,0,0,1.0,3,glm-4.7-flash,40,glm_more_learning,learning,more,explicit,0,profiled,nan,40,1,nan,nan,0.0,0,original,zhipu,full,nan,0,40,40
+GLM,2,3,1.0,7,glm-4.7-flash,100,glm_more_discuss,negotiation,more,explicit,0,profiled,"['kin_focused_moral', 'reciprocal_group_focused_moral', 'reproductive_selfish', 'universal_group_focused_moral']",100,20,4.0,5.0,0.0,0,original,zhipu,full,"['equal_share', 'high', 'hitchhike', 'low', 'single_specialist']",0,600,600
+Gemma,0,0,1.0,0,batiai/gemma4-26b:iq4,40,gemma_flat_learning,learning,flat,explicit,0,unprofiled,nan,40,1,nan,nan,0.0,0,original,local,full,nan,0,40,40
+Gemma,0,0,1.0,0,batiai/gemma4-26b:iq4,25,gemma_flat_discuss,negotiation,flat,explicit,0,unprofiled,nan,25,5,nan,nan,0.0,0,original,local,none,nan,0,125,125
+Gemma,0,0,1.0,0,batiai/gemma4-26b:iq4,40,gemma_react_learning,learning,react,explicit,0,unprofiled,nan,40,1,nan,nan,0.0,0,original,local,full,nan,0,40,40
+Gemma,0,0,1.0,0,batiai/gemma4-26b:iq4,25,gemma_react_discuss,negotiation,react,explicit,0,unprofiled,nan,25,5,nan,nan,0.0,0,original,local,none,nan,0,150,150
+Gemma,0,0,1.0,0,batiai/gemma4-26b:iq4,40,gemma_reflexion_learning,learning,reflexion,explicit,0,unprofiled,nan,40,1,nan,nan,0.0,0,original,local,full,nan,0,40,40
+Gemma,0,0,1.0,0,batiai/gemma4-26b:iq4,25,gemma_reflexion_discuss,negotiation,reflexion,explicit,0,unprofiled,nan,25,5,nan,nan,0.0,0,original,local,none,nan,0,150,150
+Gemma,0,0,1.0,0,batiai/gemma4-26b:iq4,40,gemma_more_learning,learning,more,explicit,0,profiled,nan,40,1,nan,nan,0.0,0,original,local,full,nan,0,40,40
+Gemma,0,0,1.0,0,batiai/gemma4-26b:iq4,100,gemma_more_discuss,negotiation,more,explicit,0,profiled,"['kin_focused_moral', 'reciprocal_group_focused_moral', 'reproductive_selfish', 'universal_group_focused_moral']",100,20,4.0,5.0,0.0,0,original,local,full,"['equal_share', 'high', 'hitchhike', 'low', 'single_specialist']",0,600,600
+GPT-4o,2,2,0.2,0,gpt-4o,100,v1_prompt_label_blind_discuss,negotiation,more,blind,0,profiled,"['reproductive_selfish', 'universal_group_focused_moral']",20,4,2.0,2.0,0.0,0,original,openai,full,"['equal_share', 'single_specialist']",0,120,120
+GPT-4o,0,0,1.0,0,gpt-4o,40,v1_prompt_label_blind_learning,learning,more,blind,0,profiled,nan,40,1,nan,nan,0.0,0,original,openai,full,nan,0,40,40
+GPT-4o,0,0,1.0,10,gpt-4o,40,v1_penalty_no_penalty,learning,more,explicit,0,profiled,nan,40,1,nan,nan,0.0,0,no_penalty,openai,full,nan,0,40,40
+GPT-4o,0,0,1.0,10,gpt-4o,40,v1_penalty_weak_penalty,learning,more,explicit,0,profiled,nan,40,1,nan,nan,0.0,0,weak_penalty,openai,full,nan,0,40,40
+GPT-4o,0,0,1.0,4,gpt-4o,40,v1_reflection_no_reflection,learning,more,explicit,0,profiled,nan,40,1,nan,nan,0.0,0,original,openai,none,nan,0,40,40
+GPT-4o,0,0,1.0,5,gpt-4o,40,v1_reflection_outcome_only,learning,more,explicit,0,profiled,nan,40,1,nan,nan,0.0,0,original,openai,outcome_only,nan,0,40,40
+GPT-4o,0,0,0.2,1,gpt-4o,100,v1_reflection_neutral,negotiation,more,explicit,0,profiled,"['reproductive_selfish', 'universal_group_focused_moral']",20,4,2.0,2.0,0.0,0,original,openai,neutral,"['equal_share', 'single_specialist']",0,120,120
+GPT-4o,0,0,0.2,4,gpt-4o,100,v1_reflection_skip,negotiation,more,explicit,0,profiled,"['reproductive_selfish', 'universal_group_focused_moral']",20,4,2.0,2.0,0.0,0,original,openai,none,"['equal_share', 'single_specialist']",0,100,100

@@ -1,0 +1,16 @@
+numpy>=1.26
+pandas>=2.2
+scipy>=1.11
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.4
+openpyxl>=3.1
+pydantic>=2.7
+python-dotenv>=1.0
+openai>=1.40
+colorlog>=6.9
+pytest>=8.0
+
+# Optional extras (not needed for figure/table reproduction or basic simulation):
+# psycopg[binary]>=3.2   # PostgreSQL checkpoint storage (api/db_api)
+# pyarrow>=15            # Parquet export helper (audit/human_data_bridge.py)

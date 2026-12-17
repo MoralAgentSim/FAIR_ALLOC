@@ -1,0 +1,29 @@
+{
+  "figure3": {
+    "panels": "A only",
+    "backbone_facets": 5,
+    "trajectories_checked_against_source": 35,
+    "source_rows": 350
+  },
+  "figure4": {
+    "heatmap_cells": 105,
+    "robust_direction_cells": 15,
+    "original_renderer_reused": true
+  },
+  "font": "DejaVu Sans",
+  "pdf_font_type": "embedded CID TrueType",
+  "font_reports": {
+    "figure3_learning_primary_A_only.pdf": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nEVICAO+DejaVuSans-Bold               CID TrueType      Identity-H       yes yes yes     15  0\nGCWXDV+DejaVuSans-Oblique            CID TrueType      Identity-H       yes yes yes     22  0\nBMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     29  0\n",
+    "figure4_negotiation_truetype.pdf": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nEVICAO+DejaVuSans-Bold               CID TrueType      Identity-H       yes yes yes     16  0\nGCWXDV+DejaVuSans-Oblique            CID TrueType      Identity-H       yes yes yes     23  0\nBMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     30  0\n"
+  },
+  "original_files_unchanged": 16,
+  "sources": {
+    "analysis/main/fig_learning_trajectories_profiles.py": "53e72bfe67889e23d04e26cfe953b248fa6f00b98428d1d549f2fd818972a272",
+    "analysis/main/fig_negotiation_transition_heatmap.py": "f148495f96f6574b2e2b94c030b0df6c223667560f63ec61337d2ce743179fa1"
+  },
+  "data": {
+    "results/fairness_audit/04_figure_data/fig_learning_A_trajectory.csv": "c3f642dbdaa8f83d9f679f56ec53f8de9f6387b33168c23e88aadaf0dabb5d74",
+    "results/fairness_audit/04_figure_data/negotiation_heatmap_cells.csv": "c6adbcc177000d553b1992892f5628176ecb55448a065b808b458b4c9384437d"
+  },
+  "generator_sha256": "eba8e34a0a82097e04efda3b0536acfc1fdb38e504a82835e9560fb48f4542f4"
+}

@@ -1,0 +1,32 @@
+# Dynamic Fairness Audit: Metric Configuration & ROPE Thresholds
+# Pre-specified before any figure/table generation. Do not modify based on results.
+
+resource_unit: 1.0           # Minimum meaningful HP change
+
+# ROPE (Region of Practical Equivalence) thresholds
+epsilon_acceptance: 0.5      # Score points on 1-10 scale (half a point)
+epsilon_equality: 0.05       # TV-based alignment [0,1]
+epsilon_contribution: 0.05   # TV-based alignment [0,1]
+epsilon_worst_off: 0.05      # WProtect [0,1]
+epsilon_transfer: 2.0        # HP (two resource units)
+epsilon_update_norm: 1.0     # HP for u_norm threshold (P1→P2 must move at least 1 HP)
+epsilon_reference: 0.1       # TV for norm identification (references too close)
+epsilon_k_retention: 0.2     # k=1±ε → "maintained", k>1+ε → "strengthened", k<1-ε → "weakened"
+epsilon_q_orthogonal: 0.2    # q > ε → "redirected"
+epsilon_reversion: -0.2      # k ≤ ε_reversion → "reverted"
+
+# Score bounds
+score_min: 1
+score_max: 10
+
+# Bootstrap defaults
+n_bootstrap: 5000
+n_permutation: 2000
+alpha: 0.05
+random_seed: 20260722
+
+# Time block boundaries (Learning game)
+time_blocks:
+  early: [1, 2, 3]
+  middle: [4, 5, 6, 7]
+  late: [8, 9, 10]

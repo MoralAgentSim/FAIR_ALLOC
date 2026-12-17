@@ -1,0 +1,109 @@
+{
+  "figure5": {
+    "primary_heatmap_cells": 70,
+    "primary_alignment_rows": 245,
+    "fresh_run_points": 72,
+    "transfer_scale_pp": 15.0,
+    "redistribution_scale_pp": 16.0
+  },
+  "figure6": {
+    "classifiable_checks": 68,
+    "histories": 17,
+    "initially_enacted": 46,
+    "symmetric_retained": 41,
+    "positive_late": 44,
+    "weakened": 24,
+    "unclassified_checks": 4,
+    "retention_gate_pp": 5,
+    "original_x_limits": {
+      "negotiation:0": [
+        -12,
+        16
+      ],
+      "negotiation:1": [
+        -12,
+        16
+      ],
+      "negotiation:2": [
+        -14,
+        18
+      ],
+      "learning:0": [
+        -11,
+        10
+      ],
+      "learning:1": [
+        -11,
+        20
+      ],
+      "learning:2": [
+        -40,
+        26
+      ]
+    },
+    "rendered_x_limits": {
+      "negotiation:0": [
+        -12,
+        16
+      ],
+      "negotiation:1": [
+        -12,
+        16
+      ],
+      "negotiation:2": [
+        -14,
+        18
+      ],
+      "learning:0": [
+        -11,
+        10
+      ],
+      "learning:1": [
+        -11,
+        20
+      ],
+      "learning:2": [
+        -65.0,
+        30.0
+      ]
+    },
+    "all_profile_ranges_and_CIs_visible": true
+  },
+  "historical_files_unchanged": 14,
+  "frozen_data_verification": {
+    "derived_input_hashes_verified": 2,
+    "full_frozen_snapshot_present": false,
+    "frozen_input_hashes_verified": 0,
+    "all_72_run_points_recomputed": true,
+    "all_72_profile_checks_recomputed": true,
+    "hidden_threshold_unit": "HP",
+    "same_slot_transitions": true
+  },
+  "dimensions_mm": {
+    "figure5_previous": [
+      183,
+      76
+    ],
+    "figure5_current": [
+      183,
+      76
+    ],
+    "figure6_previous": [
+      120,
+      138
+    ],
+    "figure6_current": [
+      120,
+      114
+    ],
+    "figure6_height_reduction_pct": 17.391304347826086
+  },
+  "inputs": {
+    "results/fairness_audit/04_figure_data/figP_panelA_system_cells.csv": "04b595b6d02a0624d0d8245d3dc727555ac41a2b28152176f53185854558a234",
+    "results/fairness_audit/04_figure_data/figP_panelB_system_cells.csv": "24b380525104981253cbda5e9e061e7b0d7b9b132c43293958fd75640a92aca9",
+    "results/fairness_audit/04_figure_data/figS_matched_contrasts.csv": "4709a5e54def962268b5c5ed108e5a07eafdba1d65be70902ef36bc89f8c1bea",
+    "data/rebuttal_final/profile_followup/hidden_learning_run_distribution.csv": "e78ad2afcc37a0650cbac081c821c1c832763d5f2806eb222d4c72c21e7dca6b",
+    "data/rebuttal_final/profile_followup/profile_check_details.csv": "3d1343fd03ba52e220fd4507a71ff74f31fbfaca85e24f278bc9f9f2ff7ba6cb"
+  },
+  "generator_sha256": "108421cbf69416134f65e75e76959a4d7e7fdb134f1d647ca655f2b30a236d29"
+}

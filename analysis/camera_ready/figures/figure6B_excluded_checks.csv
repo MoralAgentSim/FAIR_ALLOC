@@ -1,0 +1,5 @@
+run_id,backbone,profile,initial,late,delta_pp,initial_enacted,late_positive,late_above_5,complete_late_cycles,enacted,retained,weakened,eligible,exclusion_reason
+aaai27-w1-seed-more-qwen-s4,qwen,self,60.00000000000001,,,True,,,False,,,,False,Incomplete four-profile late cycles 8–10
+aaai27-w1-seed-more-qwen-s4,qwen,kin,16.11111111111111,,,True,,,False,,,,False,Incomplete four-profile late cycles 8–10
+aaai27-w1-seed-more-qwen-s4,qwen,reciprocal,7.77777777777778,,,True,,,False,,,,False,Incomplete four-profile late cycles 8–10
+aaai27-w1-seed-more-qwen-s4,qwen,universal,33.333333333333336,,,True,,,False,,,,False,Incomplete four-profile late cycles 8–10

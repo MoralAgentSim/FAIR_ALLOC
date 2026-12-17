@@ -1,0 +1,4 @@
+condition,penalty,self_kin_ratio,self_kin_slope,retained_hp,total_allocated_hp,final_score,penalty_freq
+No penalty,0,1.0,0.0,30.0,0.0,4.0,0.0
+Weak penalty,5,1.0,0.0,30.0,0.0,6.25,0.225
+Original,20,0.8533333333333333,0.0294949494949495,20.4,9.6,5.0,0.15

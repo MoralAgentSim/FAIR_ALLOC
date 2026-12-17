@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+*.log
+logs/
+.DS_Store
+.ipynb_checkpoints/
+analysis/camera_ready/figures/figure_size_proof.aux
+analysis/camera_ready/figures/figure_size_proof.log

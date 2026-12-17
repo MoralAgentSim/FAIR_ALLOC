@@ -1,0 +1,14 @@
+{
+  "experiment_id": "rebuttal-llm-v1-penalty-learning-weak_penalty",
+  "negotiated_rounds": 0,
+  "learning_records": 40,
+  "moral_types_negotiated": [],
+  "moral_types_learning": [
+    "kin_focused_moral",
+    "reciprocal_group_focused_moral",
+    "reproductive_selfish",
+    "universal_group_focused_moral"
+  ],
+  "prompt_variant": "explicit",
+  "chat_model": "gpt-4o"
+}

@@ -1,0 +1,2 @@
+source,condition,moral_type,n,mean,median,std,ci_low,ci_high
+phase2-qwen-reflexion-unprofiled-discuss-v2,original,reflexion_unprofiled,25,0.18,0.0,2.5642981495918136,-0.88,1.09
