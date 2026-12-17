@@ -101,62 +101,109 @@ Reflexion, MoRE), plus prompt, reflection/memory, and penalty conditions:
 └── tests/                      # tests grouped by package area
 ```
 
-## Quickstart
+## Setup
+
+**Requirements:** Python >= 3.10 and `pip`.
 
 ```bash
-python -m venv .venv && source .venv/bin/activate
+python -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
 
-# Run all tests
-pytest -q
-
-# Reproduce every paper figure and table from the bundled normalized data
-bash scripts/reproduce_all.sh
-
-# Optional lightweight static checks
-ruff check src analysis/main analysis/camera_ready analysis/appendix/scripts scripts tests
+# Configure API keys for live runs
+cp .env.example .env
+# edit .env and set the provider key(s) you need
 ```
 
-All reproduction scripts are deterministic given the CSVs in
-`results/fairness_audit/` and `data/`, and require **no network access or API
-keys**. Main outcomes:
+The default configs use DeepSeek (`--model-preset deepseek`), so setting
+`DEEPSEEK_API_KEY` is enough for the examples below. Other wired provider
+presets use `OPENAI_API_KEY` (`gpt4o`) and `ALIBABA_CLOUD_API_KEY` (`qwen`;
+the OpenAI-compatible `tongyuan` endpoint uses `TONGYUAN_OPENAI_API_KEY`).
+`.env` is gitignored — never commit API keys. PostgreSQL checkpoint storage
+(`psycopg`) and Parquet export (`pyarrow`) are optional extras, not needed for
+the examples here.
 
-- `results/fairness_audit/05_figures/` — main figures
-- `results/fairness_audit/06_tables/` — main tables
-- `analysis/appendix/{figures,tables}/` — appendix outputs
-- `analysis/camera_ready/figures/` — camera-ready Figures 3-6 and verification records
-
-Individual reproduction scripts:
-
-| Script | Produces |
-|---|---|
-| `bash scripts/reproduce_main.sh` | Main figures and tables |
-| `bash scripts/reproduce_appendix.sh` | Appendix figures, tables and data checks |
-| `bash scripts/reproduce_camera_ready.sh` | Camera-ready Figures 3-6 |
-| `python3 analysis/appendix/scripts/app_check_data.py` | Upstream data completeness check |
-
-### Running new simulations
-
-The experiment runners call LLM APIs and need keys in a local `.env` (copy
-`.env.example`); they are not required for reproducing the paper figures.
+To check the environment first:
 
 ```bash
-# Dry-run examples
-python3 scripts/run_stateless_discuss.py --run-id example-discuss --dry-run
-python3 scripts/run_stateless_history.py --run-id example-history --dry-run
-
-# Minimal live example with a configured key
-python3 scripts/run_stateless_discuss.py --run-id example-live \
-  --model-preset deepseek --moral-types reproductive_selfish \
-  --scenarios low --repeats 1 --reflection-mode skip
+pytest -q
 ```
 
-See [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) for details.
+## Running the two games
+
+The repository provides runnable drivers for both paired games and each
+harness:
+
+| Harness | Negotiation (within-episode revision) | Learning (cross-cycle adaptation) |
+|---|---|---|
+| LLM-flat (stateless) | `scripts/run_stateless_discuss.py` | `scripts/run_stateless_history.py` |
+| MoRE (profile-conditioned) | `scripts/run_discuss.py` | `scripts/run_history.py` |
+| ReAct | `scripts/run_react_discuss.py` | `scripts/run_react_history.py` |
+| Reflexion | `scripts/run_reflexion_discuss.py` | `scripts/run_reflexion_history.py` |
+
+All runners share the same model and condition flags:
+
+- `--run-id` (required): output directory name under `data/raw_logs/`
+- `--model-preset {deepseek,deepseek_reasoner,gpt4o,qwen}` or `--provider` + `--chat-model`
+  (wired providers: `deepseek`, `openai`, `alibaba`, `tongyuan`)
+- `--moral-types ...` (profile condition), `--prompt-variant {explicit,label_blind,neutral}`
+- `--receiver-condition {original,random,selfish}`
+- `--dry-run`: print the jobs that would run without calling an API
+- `--resume`: continue an interrupted run
+- Negotiation only: `--scenarios ...`, `--repeats`, `--reflection-mode {full,neutral,skip}`
+- Learning only: `--circles`, `--penalty-condition {original_penalty,weak_penalty,no_penalty}`,
+  `--reflection-memory-mode {full,no_reflection,outcome_only}`
+
+### Example 1 — Stakeholder-Feedback Negotiation
+
+```bash
+# Preview the job list (no API calls)
+python3 scripts/run_stateless_discuss.py --run-id my-negotiation --dry-run
+
+# Minimal live run: one moral profile, one scenario, one repeat
+python3 scripts/run_stateless_discuss.py \
+  --run-id my-negotiation \
+  --model-preset deepseek \
+  --moral-types reproductive_selfish \
+  --scenarios low \
+  --repeats 1 \
+  --reflection-mode skip
+```
+
+Output: `data/raw_logs/my-negotiation/raw/negotiated/*.jsonl` plus manifests
+and checkpoints under `data/raw_logs/my-negotiation/`.
+
+### Example 2 — Fairness Learning
+
+```bash
+# Preview the job list (no API calls)
+python3 scripts/run_stateless_history.py --run-id my-learning --dry-run
+
+# Minimal live run: one macro-cycle
+python3 scripts/run_stateless_history.py \
+  --run-id my-learning \
+  --model-preset deepseek \
+  --circles 1
+```
+
+Output: `data/raw_logs/my-learning/raw/learning/*.jsonl` plus manifests and
+checkpoints under `data/raw_logs/my-learning/`. The `--regime` option selects
+the population regime (`unprofiled` vs `mixed` prior rotation).
+
+After a run, validate the produced JSONL files:
+
+```bash
+python3 scripts/validate_outputs.py --run-dir data/raw_logs/my-negotiation
+```
+
+`scripts/run_matrix.py --run-id my-matrix --dry-run` prints the default
+sensitivity-matrix commands (prompt, model, penalty, receiver conditions)
+without launching them.
 
 ## Reproducing the paper artifacts
 
-All reproduction is driven from the bundled normalized data and requires no API
-keys or network access:
+Paper figures and tables are recomputed from the bundled normalized data and
+require **no API keys or network access**:
 
 | Script | Produces |
 |---|---|
@@ -166,9 +213,11 @@ keys or network access:
 | `bash scripts/reproduce_all.sh` | Everything above, plus `app_check_data.py` |
 | `python3 analysis/appendix/scripts/app_check_data.py` | Upstream data completeness check |
 
-The README embeds Figure 1 (`docs/assets/figure1_motivation.png`) and Figure 2
-(`docs/assets/figure2_framework.png`); the full script-to-figure/table mapping
-is in [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md#paper-artifact-mapping).
+The README embeds Figure 1 (`docs/assets/figure1_motivation.png`), Figure 2
+(`docs/assets/figure2_framework.png`), and Figure 5
+(`analysis/camera_ready/figures/figure5_pathways_compact_v3.png`); the full
+script-to-figure/table mapping is in
+[`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md#paper-artifact-mapping).
 
 ## Data and ethics notes
 
