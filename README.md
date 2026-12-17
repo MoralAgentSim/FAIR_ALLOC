@@ -47,6 +47,13 @@ These are diagnostic properties of adaptive systems, not interchangeable
 evidence of fairness; FAIR-ALLOC is a stress test and regression diagnostic,
 not deployment certification.
 
+## Representative result: revision pathways
+
+<p align="center">
+  <img src="analysis/camera_ready/figures/figure5_pathways_compact_v3.png" alt="Two-stage revision pathways: transfer change, redistribution, directional alignment, and replication across runs" width="95%">
+</p>
+<p align="center"><em>Figure 5. Two-stage revision pathways. Negotiation uses P1→P2 transitions; Learning uses adjacent cycles. Transfer change ΔT and redistribution magnitude R separate changes in how much is given from changes in who receives it, with directional alignment and replication across the independent runs.</em></p>
+
 ## Overview of the framework
 
 FAIR-ALLOC executes two paired allocation protocols with five backbones
