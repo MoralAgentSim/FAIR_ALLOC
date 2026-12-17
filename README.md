@@ -146,18 +146,22 @@ python3 scripts/run_stateless_discuss.py --run-id example-live \
 
 See [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) for details.
 
-## Paper figure and table mapping
+## Reproducing the paper artifacts
 
-| Paper output | Source script(s) | Output file(s) |
-|---|---|---|
-| Figure 1 (three audit questions) | manuscript asset | `docs/assets/figure1_motivation.png` |
-| Figure 2 (framework and architecture) | manuscript asset | `docs/assets/figure2_framework.png`, `docs/assets/figure2_framework.pdf` |
-| Figure 3 (Learning trajectories, primary, Panel A) | `analysis/camera_ready/plot_camera_ready_figures_3_4.py` | `analysis/camera_ready/figures/figure3_learning_primary_A_only.*` |
-| Figure 4 (Negotiation transition heatmap) | `analysis/camera_ready/plot_camera_ready_figures_3_4.py` | `analysis/camera_ready/figures/figure4_negotiation_truetype.*` |
-| Figure 5 (Two-stage revision pathways, compact) | `analysis/camera_ready/plot_camera_ready_figure5_compact_v3.py` | `analysis/camera_ready/figures/figure5_pathways_compact_v3.*` |
-| Figure 6 (System dependence and profile checks) | `analysis/camera_ready/plot_camera_ready_figures_5_6_v2.py` | `analysis/camera_ready/figures/figure6_system_camera_ready.*` |
-| Figures S / P (intermediate exports) | `analysis/main/figS_v2.py`, `analysis/main/figP_revision_pathways.py` | `results/fairness_audit/05_figures/` |
-| Appendix A-N figures and tables | `analysis/appendix/scripts/app_*.py` | `analysis/appendix/figures/`, `analysis/appendix/tables/` |
+All reproduction is driven from the bundled normalized data and requires no API
+keys or network access:
+
+| Script | Produces |
+|---|---|
+| `bash scripts/reproduce_main.sh` | Main-paper figures and tables under `results/fairness_audit/` |
+| `bash scripts/reproduce_appendix.sh` | Appendix figures, tables and data checks under `analysis/appendix/` |
+| `bash scripts/reproduce_camera_ready.sh` | Camera-ready Figures 3-6 under `analysis/camera_ready/figures/` |
+| `bash scripts/reproduce_all.sh` | Everything above, plus `app_check_data.py` |
+| `python3 analysis/appendix/scripts/app_check_data.py` | Upstream data completeness check |
+
+The README embeds Figure 1 (`docs/assets/figure1_motivation.png`) and Figure 2
+(`docs/assets/figure2_framework.png`); the full script-to-figure/table mapping
+is in [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md#paper-artifact-mapping).
 
 ## Data and ethics notes
 

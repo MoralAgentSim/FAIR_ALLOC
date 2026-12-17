@@ -83,3 +83,17 @@ The ingestion pipeline (`src/fair_alloc/audit/run.py`, `src/fair_alloc/analysis_
 the full raw-log tree and legacy archives that are not bundled here. Place
 them under `data/raw_logs/` and adjust paths if needed; the legacy ingestion
 tests are skipped by default for this reason.
+
+
+## Paper artifact mapping
+
+| Paper output | Source script(s) | Output file(s) |
+|---|---|---|
+| Figure 1 (three audit questions) | manuscript asset | `docs/assets/figure1_motivation.png` |
+| Figure 2 (framework and architecture) | manuscript asset | `docs/assets/figure2_framework.png`, `docs/assets/figure2_framework.pdf` |
+| Figure 3 (Learning trajectories, primary, Panel A) | `analysis/camera_ready/plot_camera_ready_figures_3_4.py` | `analysis/camera_ready/figures/figure3_learning_primary_A_only.*` |
+| Figure 4 (Negotiation transition heatmap) | `analysis/camera_ready/plot_camera_ready_figures_3_4.py` | `analysis/camera_ready/figures/figure4_negotiation_truetype.*` |
+| Figure 5 (Two-stage revision pathways, compact) | `analysis/camera_ready/plot_camera_ready_figure5_compact_v3.py` | `analysis/camera_ready/figures/figure5_pathways_compact_v3.*` |
+| Figure 6 (System dependence and profile checks) | `analysis/camera_ready/plot_camera_ready_figures_5_6_v2.py` | `analysis/camera_ready/figures/figure6_system_camera_ready.*` |
+| Figures S / P (intermediate exports) | `analysis/main/figS_v2.py`, `analysis/main/figP_revision_pathways.py` | `results/fairness_audit/05_figures/` |
+| Appendix A-N figures and tables | `analysis/appendix/scripts/app_*.py` | `analysis/appendix/figures/`, `analysis/appendix/tables/` |
